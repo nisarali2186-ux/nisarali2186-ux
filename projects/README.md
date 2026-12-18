@@ -20,6 +20,8 @@ This directory documents selected engineering and research projects. Each page s
 
 ## Publication and reproducibility notes
 
+- [Research and Project Release Readiness](release-readiness.md) — evidence inventory, release blockers, and publication gates.
+
 - EAGLE-SDN and ORBIT-X are described as manuscripts under peer review in the available project records; their manuscripts and unpublished data are not reproduced here.
 - TRACE-IDS is recorded as completed and prepared for submission; no dataset or source archive was available for this publication.
 - ZTFire-OSS is an M.Sc. thesis/prototype. Hardware throughput or production deployment claims are not made.
