@@ -64,7 +64,12 @@ def generate_requests(count: int = 24000, seed: int = SEED) -> list[Request]:
         rows.append(Request(
             origin_internal=internal,
             role=role,
-            source_zone="internal" if internal else "external",
+            source_zone=(
+                rng.choices(
+                    ("corp", "research", "finance", "iot", "guest"),
+                    weights=(0.42, 0.18, 0.12, 0.10, 0.18),
+                )[0] if internal else "external"
+            ),
             destination_zone={"portal": "dmz", "research_db": "research",
                               "finance_db": "finance", "iot_broker": "iot"}[resource],
             resource=resource,
@@ -88,13 +93,19 @@ def ground_truth(r: Request) -> bool:
 
 
 def perimeter(r: Request) -> bool:
+    """Coarse perimeter control: any internal origin to a permitted service port."""
     return r.origin_internal and r.port in {443, 5432, 8883}
 
 
 def microsegment(r: Request) -> bool:
+    """Explicit source-zone to destination-service allow-list."""
     allowed = {
-        ("internal", "dmz", 443), ("internal", "research", 5432),
-        ("internal", "finance", 5432), ("internal", "iot", 8883),
+        ("corp", "dmz", 443),
+        ("research", "dmz", 443),
+        ("research", "research", 5432),
+        ("finance", "finance", 5432),
+        ("iot", "iot", 8883),
+        ("guest", "dmz", 443),
     }
     return (r.source_zone, r.destination_zone, r.port) in allowed
 
@@ -102,7 +113,7 @@ def microsegment(r: Request) -> bool:
 def zero_trust(r: Request) -> bool:
     identity = r.token_valid and r.role in ROLE_ACCESS and r.resource in ROLE_ACCESS[r.role]
     device = r.device_compliant
-    context = r.business_hours and r.source_zone in {"internal", "external"}
+    context = r.business_hours and r.source_zone in {"corp", "research", "finance", "iot", "guest", "external"}
     risk_ok = r.risk < 0.63
     score = 0.30 * float(identity) + 0.25 * float(device) + 0.20 * float(context) + 0.25 * (1-r.risk)
     if not (identity and device and r.mfa and risk_ok):
