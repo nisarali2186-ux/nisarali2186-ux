@@ -3,6 +3,7 @@
 Code, configuration and per-seed results for **EAGLE-SDN: A Transparent Entropy-Guided Multipath Control Loop for DDoS-Resilient Software-Defined Networks**.
 
 - Author: Nisar Ali, Department of Computer Engineering, Sir Syed University of Engineering & Technology, Karachi, Pakistan. ORCID [0009-0003-2308-8041](https://orcid.org/0009-0003-2308-8041)
+- Archived on Zenodo: [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) (version 2.0.0; all versions: [10.5281/zenodo.25393978](https://doi.org/10.5281/zenodo.25393978)). The Zenodo file `eagle-sdn-v2-release.zip` (md5 3eb2794fcf59b828d9acec1316e57b7c) is byte-identical to `../eagle-sdn-v2-release.zip` here.
 - The associated manuscript is under peer review. This deposit holds code and results only.
 
 ## What this is and is not

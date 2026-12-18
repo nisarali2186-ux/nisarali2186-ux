@@ -1,3 +1,5 @@
+> **Superseded.** This was a pre-publication placeholder. The published EAGLE-SDN deposit is [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979), with its package in [../eagle-sdn-v2](../eagle-sdn-v2/README.md). Author: Nisar Ali (sole author). The notes below are kept as a historical record.
+
 # EAGLE-SDN — Publication Deposit Candidate
 
 This directory contains metadata and release instructions for the verified EAGLE-SDN research package. The downloadable deposit candidate is prepared separately and is not yet a public DOI deposit.

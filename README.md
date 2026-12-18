@@ -27,7 +27,7 @@ and clearly separating what was measured from what was simulated.
 |---|---|---|---|
 | **Lightweight Federated Intrusion Detection for IoT Edge Networks** | Federated learning, IoT security | Preprint submitted; code and results table on Zenodo | [Zenodo DOI 10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) · [project page](projects/federated-iot-ids.md) |
 | **ZTFire-OSS** — open-source zero-trust microsegmentation | Zero trust, network security | M.Sc. thesis completed (2026); journal manuscript submitted | [reference implementation](ztfire-oss/README.md) · [project page](projects/ztfire-oss.md) |
-| **EAGLE-SDN** — entropy-guided multipath control for DDoS-resilient SDN | SDN, DDoS mitigation | Manuscript under journal review | [project page](projects/eagle-sdn.md) |
+| **EAGLE-SDN** — entropy-guided multipath control for DDoS-resilient SDN | SDN, DDoS mitigation | Manuscript under journal review; code and results on Zenodo | [Zenodo DOI 10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) · [project page](projects/eagle-sdn.md) |
 | **ORBIT-X** — explainable contextual-bandit routing for LEO satellites | Non-terrestrial networks | Manuscript submitted (2026) | [project page](projects/orbit-x.md) |
 | **TRACE-IDS** — flow-based intrusion detection | Network security | Study completed; artefacts being recovered | [project page](projects/trace-ids.md) |
 
@@ -38,6 +38,7 @@ which were re-run, and what is still missing.
 ### Publications and research outputs
 
 - Ali, N. (2026). *Code and results for: Unified Evaluation of Non-IID Skew, Poisoning, and Communication Cost in Lightweight Federated Intrusion Detection for IoT Edge Networks* (v1) [Software]. Zenodo. [doi:10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473)). Record checked 18 Dec 2026: sole author Nisar Ali; it is the Federated IoT IDS artefact and is unrelated to EAGLE-SDN.
+- Ali, N. (2026). *EAGLE-SDN v2: code and results for a transparent entropy-guided multipath control loop for DDoS-resilient software-defined networks* (v2.0.0) [Software]. Zenodo. [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) (all versions: [10.5281/zenodo.25393978](https://doi.org/10.5281/zenodo.25393978)). Code and simulation results only; the manuscript is under journal review.
 
 **Research interests:** zero-trust architecture · software-defined networking ·
 IoT and edge security · intrusion detection · network telemetry and resilience ·
