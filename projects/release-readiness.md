@@ -38,3 +38,10 @@ The GitHub profile README was also updated with the user's education and profess
 ## Follow-up model refinement — 18 December 2026
 
 The first CI run exposed a modelling defect: perimeter and microsegmentation had identical classifications because the generated dataset only used a single generic internal zone. The reconstruction now generates distinct corp, research, finance, IoT, and guest source zones and applies an explicit zone-to-service allow-list for microsegmentation. A regression test now asserts that microsegmentation allows fewer requests than the coarse perimeter model. This is a methodology refinement, not a thesis result. The updated commit is awaiting a fresh GitHub Actions run; the earlier successful CI run applies to the previous implementation only.
+
+
+## EAGLE-SDN publication deposit preparation — 18 December 2026
+
+Prepared a clean deposit candidate with anonymous manuscript PDF, LaTeX source, code, archived results, audit report, SHA-256 manifest, CITATION.cff and Zenodo metadata draft. The third-party InSDN dataset archive was excluded because the supplied notice identifies it as CC BY-NC 4.0; its attribution/licence notice remains. A matching metadata/checklist directory was committed under `research/eagle-sdn-deposit/`.
+
+**Not yet published:** no Zenodo DOI has been minted and no journal submission has been made. The current manuscript remains anonymous and needs human confirmation of complete author list/order, affiliations, corresponding author, contributions, funding, conflicts, data/ethics statements and final AI-assistance disclosure. These must not be guessed from the profile. The connected tools available in this session do not provide a Zenodo deposit/upload action or GitHub Release-asset publishing action, so the package is prepared but not uploaded to Zenodo. No journal has been selected or submitted.
