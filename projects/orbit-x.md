@@ -1,7 +1,7 @@
 # ORBIT-X — Explainable Contextual-Bandit Routing
 
 **Category:** Non-terrestrial networks and intelligent routing  
-**Status:** Research manuscript submitted and under peer review (per project records).
+**Status:** Manuscript submitted to the Pakistan Journal of Engineering and Technology (PakJET) on 15 August 2026; the journal opened a pre-review comments discussion on 21 August 2026. Current status not confirmed. A related paper (SAT-HOPE, contextual-bandit LEO handover) was submitted to IEEE ICC 2027.
 
 ## Overview
 
@@ -19,4 +19,4 @@ The research direction considers how contextual network conditions can inform ro
 
 ## Artifact status
 
-The available project records provide a research summary but not a verified source-code archive, dataset, experiment seeds, or full reproducibility package. This page is descriptive only. The under-review manuscript is not reproduced here.
+An audit on 18 December 2026 of Drive, email and project files found submission correspondence only. No manuscript file, simulator source, seeds or raw results were located, so no results are claimed or reproduced here.

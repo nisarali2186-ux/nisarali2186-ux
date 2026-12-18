@@ -80,7 +80,10 @@ M.Sc. thesis and prototype exploring contextual authorization, least-privilege s
 Research on multipath control for congestion management and DDoS mitigation in software-defined IoT networks. The manuscript is recorded as submitted and under peer review.
 
 ### ORBIT-X — Explainable LEO Satellite Routing
-Research on explainable contextual-bandit routing for congestion- and link-stability-aware low-Earth-orbit satellite networks. The manuscript is recorded as submitted and under peer review.
+Research on explainable contextual-bandit routing for congestion- and link-stability-aware low-Earth-orbit satellite networks. Submitted to PakJET in August 2026; current status not confirmed.
+
+### Federated IoT Intrusion Detection
+Lightweight federated intrusion detection on CIC-IoT2023 under non-IID skew, poisoning and communication limits. Code and results: [doi:10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474); preprint submitted. [Details →](projects/federated-iot-ids.md)
 
 ### TRACE-IDS — Flow-Based Intrusion Detection
 A network-security study of flow features and anomalous traffic behaviour. Project records describe it as completed and prepared for submission.
@@ -128,13 +131,13 @@ A network-security study of flow features and anomalous traffic behaviour. Proje
 
 ### Zenodo research record
 
-A research work deposited on Zenodo is available at the following record DOI:
+**Federated IoT Intrusion Detection: code and results** (Nisar Ali, Zenodo, 18 December 2026; title, author and files checked on the Zenodo record page on 18 December 2026):
 
 - **Version-specific DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474)
 - **Concept DOI (latest version):** [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473)
 
-The version-specific DOI identifies the cited deposit version; the concept DOI resolves to the latest version of that Zenodo record. Confirm the record's title, authors, files and version metadata on Zenodo before associating it with a named project or manuscript.
+The version-specific DOI identifies the cited deposit version; the concept DOI resolves to the latest version of that Zenodo record.
 
 ### EAGLE-SDN
 
-EAGLE-SDN is a separate research project. Its manuscript and code/results archive are maintained independently. Do not associate the Zenodo record above with EAGLE-SDN unless the Zenodo metadata explicitly confirms that relationship.
+EAGLE-SDN is a separate research project. Its manuscript and code/results archive are maintained independently. The Zenodo record above belongs to the federated IDS study, not to EAGLE-SDN.

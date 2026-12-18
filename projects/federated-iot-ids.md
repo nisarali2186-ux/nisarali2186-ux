@@ -1,67 +1,39 @@
 # Lightweight Federated Intrusion Detection for IoT Edge Networks
 
 **Category:** Federated learning, IoT security, edge intrusion detection  
-**Status:** Research manuscript draft; implementation and independent reproduction package not verified as publicly available.
+**Status:** Code and results archived on Zenodo; preprint submitted to Preprints.org (ID 251357, 18 December 2026, awaiting screening). Not peer reviewed.
 
-## Research question
+- **Software and results DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473))
+- **Paper:** *Unified Evaluation of Non-IID Skew, Poisoning, and Communication Cost in Lightweight Federated Intrusion Detection for IoT Edge Networks* (sole author: Nisar Ali)
 
-How can a lightweight federated intrusion detector balance non-IID client data, poisoning resilience, communication cost, and edge-device constraints without relying on expensive cryptographic aggregation?
+## Method
 
-## Proposed method
+A lightweight 1-D CNN (about 18,600 parameters) trained with a class-balanced FedProx objective, median-norm clipping with coordinate-wise trimmed-mean aggregation, top-k sparsification with 8-bit quantization and error feedback, and optional DP-SGD.
 
-The manuscript draft describes a framework combining:
-- A lightweight one-dimensional CNN for flow-level features.
-- Class-balanced local training and a proximal regularization term.
-- Update norm clipping and trimmed-mean aggregation.
-- Top-k sparsification and 8-bit quantization.
-- Optional differential privacy.
+## Setup
 
-## Reported draft evaluation
+CIC-IoT2023, class-balanced sample of 60 capture files (279,486 flows, 8 classes), 20 clients, 20 rounds, 6 seeds, Dirichlet label skew from IID to α = 0.1, label-flip and scaled sign-flip poisoning at 10–30% of clients. 276 runs, 0 failures.
 
-The manuscript reports experiments on a class-balanced CIC-IoT2023 sample of 279,486 flows, using 20 clients, 20 communication rounds, and six random seeds. It reports:
-- Centralized macro-F1: 0.704.
-- At Dirichlet 0.1, proposed method macro-F1: 0.473 versus 0.412 for FedAvg.
-- At 20% malicious clients, the proposed method's macro-F1 decreases by 6.8 points in the described attacks.
-- Top-k sparsification with 32-bit values reduces upload size by 5x at a reported 0.47-point macro-F1 cost; the draft states 8-bit quantization reduces upload size by 8x.
+## Reported results (6-seed means)
 
-These are manuscript-reported results, not independently reproduced in this repository.
+| Measure | Value |
+|---|---|
+| Centralized macro-F1 | 0.704 |
+| Dirichlet 0.1: proposed vs FedAvg macro-F1 | 0.473 vs 0.412 (closes 21% of the gap; H1 criterion of 50% **not met**) |
+| 20% malicious clients: proposed macro-F1 drop | 6.8 points (label flip and model poisoning); FedAvg drops 48.5 points under model poisoning (H2 5-point criterion **not met**) |
+| Top-k 0.1, 32-bit | 5.0× smaller upload, 0.47-point cost; 8-bit default 8.0× (H3 supported) |
+| False-positive rate, no attack | 0.435 (too high for unattended deployment) |
+| Wilcoxon tests vs FedAvg/FedProx | Not significant at p < 0.05 |
 
-## Manuscript audit (18 December 2026)
+## Verification (18 December 2026)
 
-The Drive search located the Word manuscript draft but did not locate an accompanying code/results ZIP, trained weights, run logs, or Raspberry Pi measurement archive. The draft is not submission-ready as currently written. Specific blockers include:
+- **Archived check:** re-running `make_tables.py` on the 276 archived per-run JSON files regenerates every table, the abstract numbers and `all_runs.csv` byte-for-byte. The `all_runs.csv` in the Zenodo record is identical.
+- **Fresh pipeline check:** the synthetic smoke sweep (132 runs) completes with 0 failures. Synthetic numbers are not results.
+- **Not re-run:** the real-data sweep was not independently re-executed in this audit. It requires the CIC-IoT2023 download and several CPU hours. Command: see the README in the Zenodo archive.
+- **Code review:** standard per-class Dirichlet partition, scaling and imputation fitted on training data only, and a standard trimmed-mean aggregator. No train/test leakage found.
 
-- The abstract and results describe six seeds, while the statistical protocol says five seeds.
-- The contributions section promises two datasets and physical Raspberry Pi measurements, but the results and limitations explicitly say Edge-IIoTset and Raspberry Pi experiments were not run.
-- The paper describes a unified protocol and open-source release as contributions, but its Data and Code Availability section still contains `[Add repository link.]` and says code will be released on acceptance.
-- The ethics/conflict statement says `[Confirm and edit.]`, and acknowledgments still contain `[Add funding and supervisor acknowledgments.]`.
-- The literature review itself instructs the author to refresh recent work and verify publisher metadata. It also notes that several references are not yet verified against full texts/publisher records.
-- The paper reports a high no-attack false-positive rate (0.4349), severe-skew performance below its stated success criterion, and no statistically significant improvement under the reported six-seed tests. These negative findings must remain visible rather than being removed for presentation.
+## Limitations stated in the paper
 
-These issues need reconciliation against the actual experiment logs and source code before the paper is submitted or results are advertised as reproducible.
+One dataset only. Edge-IIoTset and Raspberry Pi latency, memory and energy measurements were **not** run. Client partitions are synthetic. DP accounting is conservative. The Flower app and Pi script were tested only on synthetic data or x86.
 
-## Explicit limitations in the manuscript
-
-- Edge-IIoTset experiments were not run.
-- Raspberry Pi latency, memory, and energy measurements were not run.
-- The draft reports a false-positive rate of 0.43 in the no-attack condition, which is too high for unattended deployment.
-- Statistical tests with six seeds did not reach the stated p < 0.05 threshold.
-- The manuscript itself contains unresolved pre-submission tasks, including reference verification, author statements, acknowledgments, and a code repository link.
-
-## Release and reproducibility status
-
-A Word manuscript draft was located in the author's connected Drive. No corresponding verified source archive, trained weights, raw run outputs, dataset-processing scripts, or Raspberry Pi measurements were located during the Drive review.
-
-Accordingly, this page records the research direction and draft-reported findings only. It does not claim that the implementation is complete, that the results have been independently reproduced, or that the manuscript has been accepted or published.
-
-## Next release requirements
-
-1. Recover the exact source, configuration, raw logs, and six-seed outputs used for the draft.
-2. Resolve the five-versus-six-seed inconsistency from the run records and update every table and statement consistently.
-3. Verify dataset sampling, source-file split logic, feature preprocessing, client partitions, and leakage controls.
-4. Re-run the reported experiments and retain raw outputs; do not fabricate missing runs.
-5. Reframe uncompleted contributions: remove or clearly mark Edge-IIoTset and Raspberry Pi work as future work unless actually measured.
-6. Verify every reference against publisher records and current literature; confirm the ethics/conflict and funding/acknowledgment statements.
-7. Replace the repository-link placeholder only after a tested, licensed source release exists.
-8. Publish code, data-generation scripts, environment lockfile, and results with a clear license only after provenance and privacy checks.
-
-No private traffic, client data, credentials, or employer systems are included.
+CIC-IoT2023 is not redistributed. Cite: Neto et al., *Sensors* 23(13):5941, 2023, doi:10.3390/s23135941.

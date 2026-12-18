@@ -41,3 +41,21 @@ def test_microsegmentation_is_a_strict_subset_of_perimeter_access():
     # different requests. Compare the actual decisions, not aggregate counts.
     assert all(not microsegment(row) or perimeter(row) for row in rows)
     assert any(perimeter(row) and not microsegment(row) for row in rows)
+
+
+def test_ground_truth_is_not_identical_to_zero_trust():
+    # Regression test: the evaluation must not be circular. If the policy's
+    # decisions equal the labels on every request, recall/precision are
+    # artefacts of the generator rather than measurements of the policy.
+    rows = generate_requests(24000, 2024)
+    assert any(zero_trust(r) != ground_truth(r) for r in rows)
+    metrics = confusion(rows, zero_trust)
+    assert metrics["fn"] > 0
+
+
+def test_policies_do_not_read_hidden_fields():
+    import inspect
+    from ztfire import reproduction as m
+    for fn in (m.perimeter, m.microsegment, m.zero_trust, m.zero_trust_ips):
+        src = inspect.getsource(fn)
+        assert "true_risk" not in src and "compromised" not in src

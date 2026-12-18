@@ -65,3 +65,9 @@ The next legitimate step is to recover the original artifact from the author/sup
 ## Source document
 
 Author's thesis PDF (private Drive): https://drive.google.com/file/d/1AUfy0mC0gClc8MOwN9RUoYc1NpivPdgV/view
+
+## Ground-truth correction (18 December 2026)
+
+An audit found that the reconstruction's `zero_trust` decision checked exactly the same conditions as `ground_truth`. Zero-trust recall was therefore 1.0 by construction, and its metrics measured the request generator rather than the policy. The ground truth now uses two hidden attributes that no policy can read: a true risk value (the policy sees it with Gaussian noise, SD 0.10) and a 3% share of sessions with stolen but valid credentials. Both values are reconstruction assumptions, not thesis parameters. Two regression tests enforce that the labels are not identical to the zero-trust decisions and that policies do not read the hidden fields.
+
+With seed 2024 and 24,000 requests, unauthorized exposure is now 81.5% (perimeter), 27.8% (microsegmentation), 7.4% (zero trust) and 4.6% (zero trust + IPS). Zero-trust recall is 0.929. These are reconstruction outputs and must not be cited as thesis results.
