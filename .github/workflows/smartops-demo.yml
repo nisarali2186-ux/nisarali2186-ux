@@ -10,6 +10,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      GRAFANA_ADMIN_PASSWORD: ci-only-not-secret
     defaults:
       run:
         working-directory: smartops-demo
@@ -27,8 +29,6 @@ jobs:
       - name: amtool check-config
         run: docker run --rm -v "$PWD/alertmanager:/cfg:ro" --entrypoint amtool prom/alertmanager:v0.28.0 check-config /cfg/alertmanager.yml
       - name: Bring up the stack and check every target is healthy
-        env:
-          GRAFANA_ADMIN_PASSWORD: ci-only-not-secret
         run: |
           docker compose up -d --build
           for i in $(seq 1 30); do
