@@ -1,0 +1,15 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "EAGLE-SDN: A Transparent Entropy-Guided Multipath Control Loop for DDoS-Resilient Software-Defined Networks",
+  "access_right": "open",
+  "license": "other",
+  "keywords": [
+    "software-defined networking",
+    "DDoS mitigation",
+    "multipath routing",
+    "entropy",
+    "traffic engineering"
+  ],
+  "notes": "DO NOT PUBLISH until human authors, affiliations, funding, conflicts and rights are verified. Manuscript is anonymized. No DOI is assigned. Third-party InSDN dataset archive excluded due to CC BY-NC 4.0 restrictions."
+}
