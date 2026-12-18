@@ -26,6 +26,19 @@ The manuscript reports experiments on a class-balanced CIC-IoT2023 sample of 279
 
 These are manuscript-reported results, not independently reproduced in this repository.
 
+## Manuscript audit (18 December 2026)
+
+The Drive search located the Word manuscript draft but did not locate an accompanying code/results ZIP, trained weights, run logs, or Raspberry Pi measurement archive. The draft is not submission-ready as currently written. Specific blockers include:
+
+- The abstract and results describe six seeds, while the statistical protocol says five seeds.
+- The contributions section promises two datasets and physical Raspberry Pi measurements, but the results and limitations explicitly say Edge-IIoTset and Raspberry Pi experiments were not run.
+- The paper describes a unified protocol and open-source release as contributions, but its Data and Code Availability section still contains `[Add repository link.]` and says code will be released on acceptance.
+- The ethics/conflict statement says `[Confirm and edit.]`, and acknowledgments still contain `[Add funding and supervisor acknowledgments.]`.
+- The literature review itself instructs the author to refresh recent work and verify publisher metadata. It also notes that several references are not yet verified against full texts/publisher records.
+- The paper reports a high no-attack false-positive rate (0.4349), severe-skew performance below its stated success criterion, and no statistically significant improvement under the reported six-seed tests. These negative findings must remain visible rather than being removed for presentation.
+
+These issues need reconciliation against the actual experiment logs and source code before the paper is submitted or results are advertised as reproducible.
+
 ## Explicit limitations in the manuscript
 
 - Edge-IIoTset experiments were not run.
@@ -42,11 +55,13 @@ Accordingly, this page records the research direction and draft-reported finding
 
 ## Next release requirements
 
-1. Recover the exact source and configuration used for the six-seed runs.
-2. Verify dataset sampling, split logic, feature preprocessing, and client partitions.
-3. Re-run the reported experiments and retain raw outputs.
-4. Validate references, author/affiliation details, conflict statement, and acknowledgments.
-5. Add Edge-IIoTset and Raspberry Pi experiments only if actually performed.
-6. Publish code, data-generation scripts, environment lockfile, and results with a clear license.
+1. Recover the exact source, configuration, raw logs, and six-seed outputs used for the draft.
+2. Resolve the five-versus-six-seed inconsistency from the run records and update every table and statement consistently.
+3. Verify dataset sampling, source-file split logic, feature preprocessing, client partitions, and leakage controls.
+4. Re-run the reported experiments and retain raw outputs; do not fabricate missing runs.
+5. Reframe uncompleted contributions: remove or clearly mark Edge-IIoTset and Raspberry Pi work as future work unless actually measured.
+6. Verify every reference against publisher records and current literature; confirm the ethics/conflict and funding/acknowledgment statements.
+7. Replace the repository-link placeholder only after a tested, licensed source release exists.
+8. Publish code, data-generation scripts, environment lockfile, and results with a clear license only after provenance and privacy checks.
 
 No private traffic, client data, credentials, or employer systems are included.
