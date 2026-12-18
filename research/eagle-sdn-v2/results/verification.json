@@ -1,0 +1,9 @@
+{
+  "deterministic_rerun": true,
+  "capacity_conservation": "asserted in every run/window",
+  "core_rows": 1000,
+  "pdr_bounds": true,
+  "confusion_matrix_check": true,
+  "hysteresis_check": true,
+  "public_counts_checked": true
+}

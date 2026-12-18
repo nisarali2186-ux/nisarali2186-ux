@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "networkx": "3.7",
+  "rss_peak_kib": 139816,
+  "main_runs": 1000,
+  "residual_runs": 6600,
+  "sensitivity_runs": 1600,
+  "created": "2026-11-29"
+}

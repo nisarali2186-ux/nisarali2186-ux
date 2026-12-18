@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software or results, please cite it as below."
+title: "EAGLE-SDN v2: code and results for a transparent entropy-guided multipath control loop for DDoS-resilient software-defined networks"
+type: software
+version: "2.0.0"
+date-released: "2026-12-18"
+license: MIT
+doi: "10.5281/zenodo.25393979"
+url: "https://doi.org/10.5281/zenodo.25393979"
+repository-code: "https://github.com/nisarali2186-ux/nisarali2186-ux/tree/main/research/eagle-sdn-v2"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25393979"
+    description: "Version 2.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25393978"
+    description: "All versions (concept DOI)"
+authors:
+  - family-names: Ali
+    given-names: Nisar
+    affiliation: "Sir Syed University of Engineering & Technology, Karachi, Pakistan"
+    orcid: "https://orcid.org/0009-0003-2308-8041"
+keywords:
+  - software-defined networking
+  - DDoS mitigation
+  - entropy
+  - multipath routing
+  - traffic engineering
+  - reproducibility
+references:
+  - type: article
+    title: "InSDN: A Novel SDN Intrusion Dataset"
+    authors:
+      - family-names: Elsayed
+        given-names: Mahmoud Said
+      - family-names: Le-Khac
+        given-names: Nhien-An
+      - family-names: Jurcut
+        given-names: Anca D.
+    journal: "IEEE Access"
+    volume: 8
+    start: 165263
+    end: 165284
+    year: 2020
+    doi: "10.1109/ACCESS.2020.3022633"

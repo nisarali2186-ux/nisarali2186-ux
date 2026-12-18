@@ -1,0 +1,8 @@
+{
+  "default_metrics_unchanged": true,
+  "additional_runs": 1000,
+  "candidate_pool_runs": 800,
+  "lifetime_pinned_runs": 200,
+  "capacity_assertion": "every model window",
+  "pinned_policy": "A path drawn once at t=0 for each of 44 logical flows, retained for all 60 windows; no failures or expiry; not adaptive migration or OpenFlow validation"
+}

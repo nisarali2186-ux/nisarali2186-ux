@@ -1,0 +1,9 @@
+topology,candidates,construction_wall_ms,note
+12,1,1.0506399999599125,"Single model construction including graph, CSV and path enumeration; not controller latency"
+12,3,4.523801000004823,"Single model construction including graph, CSV and path enumeration; not controller latency"
+12,5,8.626674000026924,"Single model construction including graph, CSV and path enumeration; not controller latency"
+12,8,14.603858999976183,"Single model construction including graph, CSV and path enumeration; not controller latency"
+24,1,1.5724309999995967,"Single model construction including graph, CSV and path enumeration; not controller latency"
+24,3,6.038575999980367,"Single model construction including graph, CSV and path enumeration; not controller latency"
+24,5,10.86862500000052,"Single model construction including graph, CSV and path enumeration; not controller latency"
+24,8,20.851455999945756,"Single model construction including graph, CSV and path enumeration; not controller latency"

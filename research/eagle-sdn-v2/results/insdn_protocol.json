@@ -1,0 +1,15 @@
+{
+  "source": "https://aseados.ucd.ie/datasets/SDN/InSDN_DatasetCSV.zip",
+  "sha256": "ee89ec66705c529fef26b27dd18c6aa56d469006f7ade9cd92fd4a503e320d7d",
+  "calibration_windows": 356,
+  "test_windows": 267,
+  "benign_test": 238,
+  "flood_test": 29,
+  "raw_score_auc": 0.962474645030426,
+  "rate_mean": 2.8894662921348315,
+  "rate_std": 2.557401072523174,
+  "calibrated_threshold": 0.64,
+  "timestamp_resolution": "one minute",
+  "window_rule": "capture file and timestamp; unobserved gaps reset persistence; other-attack-only windows excluded",
+  "interpretation": "Capture-window stress test of the published score, not 1-second packet replay or an end-to-end mitigation measurement"
+}

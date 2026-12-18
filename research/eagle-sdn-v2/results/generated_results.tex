@@ -1,0 +1,21 @@
+At 75\% offered attack intensity, the 24-switch graph yields the outcomes in Table~\ref{tab:new75}. EAGLE-S improves delivery relative to SP-S and Equal3-S under identical residual demand. However, its delay proxy exceeds SP-S. Thus weighted routing does not dominate shortest-path suppression on every metric.
+\begin{table}[H]\centering\caption{New 24-switch outcomes at 75\% intensity; mean and 95\% interval half-width over 20 seeds.}\label{tab:new75}\small
+\begin{tabular}{lrrrr}\toprule Scheme & PDR (\%) & Throughput (Mbit/s) & Delay proxy (ms) & Max. offered util.\\\midrule
+EAGLE-S & 99.643 $\pm$ 0.088 & 124.554 $\pm$ 0.110 & 14.640 $\pm$ 0.032 & 0.585 $\pm$ 0.009\\
+EAGLE-noS & 96.157 $\pm$ 0.458 & 120.196 $\pm$ 0.572 & 16.937 $\pm$ 0.045 & 1.262 $\pm$ 0.021\\
+Equal3-S & 99.304 $\pm$ 0.076 & 124.129 $\pm$ 0.094 & 16.429 $\pm$ 0.019 & 0.661 $\pm$ 0.008\\
+SP & 88.920 $\pm$ 0.360 & 111.150 $\pm$ 0.449 & 13.567 $\pm$ 0.040 & 1.475 $\pm$ 0.021\\
+SP-S & 99.222 $\pm$ 0.093 & 124.028 $\pm$ 0.116 & 12.556 $\pm$ 0.027 & 0.682 $\pm$ 0.007\\
+\bottomrule\end{tabular}\end{table}
+For the 24-switch/75\% operating point, the Holm-adjusted paired tests and signed rank-biserial effects are supplied below. Positive throughput differences favor EAGLE; positive delay or utilization differences favor the comparator.
+\begin{table}[H]\centering\caption{Paired comparisons on the 24-switch graph at 75\% intensity.}\small\begin{tabular}{llrrr}\toprule Baseline & Metric & Mean difference & Holm $p$ & Effect\\\midrule
+SP-S & Mbit/s & 0.5265 & 0.0002403 & 0.962\\
+SP-S & Delay proxy & 2.0838 & 0.0001144 & 1.000\\
+SP-S & Utilization & -0.0972 & 0.0001144 & -1.000\\
+Equal3-S & Mbit/s & 0.4247 & 0.0001812 & 0.971\\
+Equal3-S & Delay proxy & -1.7892 & 0.0001144 & -1.000\\
+Equal3-S & Utilization & -0.0755 & 0.0001144 & -1.000\\
+\bottomrule\end{tabular}\end{table}
+The raw InSDN score has ROC-AUC 0.9625, but its fixed operating point produces TP=3, FN=26, TN=238 and FP=0. Recall is 10.34\%, precision is 100.00\%, and F1 is 0.1875. No false-positive suppression episode is triggered in the 238 held-out benign minutes under this protocol. This does not establish a zero population false-positive rate. In particular, the synthetic flash crowd has the same feature profile as a distributed flood and does trigger an episode.
+Whole-flow assignment on the 24-switch/75\% condition gives 99.444\% mean delivery, compared with 99.643\% for fractional allocation. This difference quantifies one finite-flow allocation effect rather than proving persistent flow affinity. The remaining parameter and residual configurations are retained in the machine-readable outputs; no single setting is declared universally optimal.
+Median simulator-run CPU time across the core is 3.50 ms and median wall time is 3.50 ms. Peak process RSS recorded by the experiment is 139816 KiB on the recorded Linux host. These quantities exclude path enumeration and do not measure actual controller work.
