@@ -1,4 +1,4 @@
-name: ZTFire-OSS tests
+name: ZTFire research reconstruction
 
 on:
   push:
@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  test:
+  test-and-reconstruct:
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -26,10 +26,12 @@ jobs:
       - run: pip install -r requirements.txt
       - run: pip install -e .
       - run: pytest
-      - run: python -m ztfire.benchmark --requests 10000 --seed 42 --output results/benchmark.json
-      - run: cat results/benchmark.json
+      - run: python -m ztfire.reproduction --requests 24000 --timing-requests 12000 --repeats 20 --seed 2024 --output results/reconstruction.json
       - uses: actions/upload-artifact@v4
         with:
-          name: ztfire-synthetic-benchmark
-          path: ztfire-oss/results/benchmark.json
+          name: ztfire-independent-reconstruction
+          path: |
+            ztfire-oss/results/reconstruction.json
+            ztfire-oss/results/security_metrics.csv
+            ztfire-oss/results/rule_lookup.csv
           if-no-files-found: error
