@@ -120,3 +120,21 @@ A network-security study of flow features and anomalous traffic behaviour. Proje
 - **GitHub:** [github.com/nisarali2186-ux](https://github.com/nisarali2186-ux)
 
 *Project descriptions distinguish completed thesis work, ongoing peer review, and projects prepared for submission. Descriptions do not imply that all original source code or datasets are currently released.*
+
+
+---
+
+## Research Publications & Repositories
+
+### Zenodo research record
+
+A research work deposited on Zenodo is available at the following record DOI:
+
+- **Version-specific DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474)
+- **Concept DOI (latest version):** [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473)
+
+The version-specific DOI identifies the cited deposit version; the concept DOI resolves to the latest version of that Zenodo record. Confirm the record's title, authors, files and version metadata on Zenodo before associating it with a named project or manuscript.
+
+### EAGLE-SDN
+
+EAGLE-SDN is a separate research project. Its manuscript and code/results archive are maintained independently. Do not associate the Zenodo record above with EAGLE-SDN unless the Zenodo metadata explicitly confirms that relationship.
