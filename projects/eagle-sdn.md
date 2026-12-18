@@ -19,4 +19,6 @@ Simulation results are not equivalent to packet-level or production network vali
 
 ## Artifact status
 
-No verified source archive, raw experiment data, seeds, or execution environment was available for this GitHub publication. This page is a high-level project description only. The peer-review manuscript and unpublished data are not reproduced here.
+An anonymized LaTeX manuscript package and a separate anonymized code/results ZIP are present in the author's Google Drive review-materials folder. The code/results bundle includes Python experiment scripts, detector and validation modules, environment metadata, result CSVs, generated figures, and an InSDN dataset archive. These files have not yet been independently re-run or security/licence-audited for public release.
+
+The bundles are intentionally not copied into this public repository while the manuscript is in peer review. Publishing from an identified GitHub account could compromise double-blind review. After the editorial decision, check the journal's policy, inspect the complete source and dataset licences, remove identifying metadata where required, reproduce the reported results, and then publish a versioned release with a DOI. Until then, this page remains a high-level project description.
