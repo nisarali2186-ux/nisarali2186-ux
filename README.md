@@ -72,7 +72,8 @@ A network-security study of flow features and anomalous traffic behaviour. Proje
 - [pfSense Monitoring Export Analysis](projects/pfsense-monitoring-analysis.md)
 - [Sindhi Language Chatbot](projects/sindhi-chatbot.md)
 
-[**Browse the complete project portfolio →**](projects/README.md)
+[**Browse the complete project portfolio →**](projects/README.md)  
+[**Research release readiness and pending artifacts →**](projects/release-readiness.md)
 
 ## Research Interests
 
