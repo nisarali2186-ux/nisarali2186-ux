@@ -72,7 +72,7 @@ A centralized operations-monitoring architecture for observing multiple client e
 
 ### ZTFire-OSS — Zero-Trust Microsegmentation
 
-A standalone reference policy engine and a thesis-methodology experiment reconstruction are available in [ztfire-oss/](ztfire-oss/README.md). The initial 24,000-request CI run passed; a follow-up correction to distinguish perimeter and microsegmentation is awaiting CI verification. This remains a reconstruction, not reproduction of the original source archive.
+A standalone reference policy engine and a thesis-methodology experiment reconstruction are available in [ztfire-oss/](ztfire-oss/README.md). The corrected GitHub Actions workflow passed its 20 automated tests, including the policy-subset check that compares individual decisions rather than aggregate counts. This remains a reconstruction, not reproduction of the original source archive.
 
 M.Sc. thesis and prototype exploring contextual authorization, least-privilege segmentation, identity integration, secure transport, threat inspection, and monitoring. The research evaluates 24,000 synthetically labelled access requests. Software microbenchmarks are not represented as physical firewall throughput.
 
