@@ -48,7 +48,7 @@ non-terrestrial networks · reproducible systems evaluation.
 | Project | What it shows |
 |---|---|
 | [**SmartOps Demo**](smartops-demo/README.md) | Runnable Prometheus + Grafana + Alertmanager monitoring stack with Blackbox probes and a synthetic Oracle-style exporter, alert rules, provisioned dashboards, tests and CI. Synthetic data only. |
-| [**ZTFire-OSS reference engine**](ztfire-oss/README.md) | Explainable default-deny policy engine and four-mode experiment reconstruction with 20 automated tests in CI. |
+| [**ZTFire-OSS reference engine**](ztfire-oss/README.md) | Explainable default-deny policy engine and four-mode experiment reconstruction with 22 automated tests in CI. |
 | [Oracle & enterprise systems](projects/oracle-enterprise-systems.md) | Oracle Database 19c, Forms/Reports 12c with WebLogic, Linux and Windows Server operations. |
 | [pfSense monitoring analysis](projects/pfsense-monitoring-analysis.md) | Interpreting long-term firewall telemetry exports and their data-quality limits. |
 | [Sindhi language chatbot](projects/sindhi-chatbot.md) | Academic NLP project (2024). |

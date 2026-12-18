@@ -21,16 +21,11 @@ The documented design includes a contextual policy service, Keycloak, FreeRADIUS
 
 The reported microbenchmark and in-memory processing values are software measurements. They must not be interpreted as physical firewall throughput or as a guarantee of production performance. Hardware-based and long-duration validation are identified as further work.
 
-## Known limitation of the current reconstruction
+## Ground truth in the reconstruction (fixed 18 December 2026)
 
-In the reconstruction, the zero-trust decision checks the same attributes that
-define the synthetic ground truth (role permission, device compliance, MFA,
-risk threshold, valid token). Its zero-trust recall is therefore 1.0 **by
-construction**, and its headline zero-trust exposure figures measure the request
-generator rather than the policy. They must not be cited as evidence for the
-thesis claims. Fixing this needs a ground truth defined independently of the
-policy (for example hidden attributes, label noise or scripted attack
-scenarios).
+Earlier versions of the reconstruction checked the same attributes in the zero-trust decision and the synthetic ground truth, so zero-trust recall was 1.0 **by construction**. The ground truth now uses two hidden attributes that no policy can read: the true risk (policies see a noisy estimate, SD 0.10) and a 3% share of sessions with stolen but valid credentials. Both are reconstruction assumptions, not thesis parameters. Regression tests enforce the separation.
+
+With seed 2024 and 24,000 requests, unauthorized exposure is 81.5% (perimeter), 27.8% (microsegmentation), 7.4% (zero trust) and 4.6% (zero trust + IPS), and zero-trust recall is 0.929. These are reconstruction outputs on synthetic data and must not be cited as thesis results.
 
 ## Reproducibility status
 

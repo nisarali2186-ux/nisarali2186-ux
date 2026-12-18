@@ -27,6 +27,8 @@ ROLE_ACCESS = {
     "admin": set(RESOURCES),
     "guest": set(),
 }
+RISK_NOISE_SD = 0.10      # reconstruction assumption, not a thesis parameter
+COMPROMISED_SHARE = 0.03  # reconstruction assumption, not a thesis parameter
 SIGNATURES = (b"../", b"UNION SELECT", b"<script", b"cmd.exe", b"/bin/sh")
 
 
@@ -45,6 +47,9 @@ class Request:
     token_valid: bool
     payload: bytes
     malicious: bool
+    # Hidden ground-truth attributes. Policies must not read these fields.
+    true_risk: float = 0.0
+    compromised: bool = False
 
 
 def generate_requests(count: int = 24000, seed: int = SEED) -> list[Request]:
@@ -60,6 +65,13 @@ def generate_requests(count: int = 24000, seed: int = SEED) -> list[Request]:
             b"normal application request" if not malicious else b"opaque encoded payload"
         )
         resource = rng.choices(RESOURCES, weights=(0.35, 0.25, 0.20, 0.20))[0]
+        # Reconstruction assumption (not from the thesis): the policy sees a
+        # noisy risk estimate, and a small share of sessions use stolen but
+        # valid credentials. Both keep the ground truth independent of the
+        # policy's own inputs, so zero-trust recall is not 1.0 by construction.
+        true_risk = rng.random()
+        observed_risk = round(min(1.0, max(0.0, true_risk + rng.gauss(0.0, RISK_NOISE_SD))), 6)
+        compromised = rng.random() < COMPROMISED_SHARE
         role = rng.choices(ROLES, weights=(0.35, 0.30, 0.10, 0.25))[0]
         rows.append(Request(
             origin_internal=internal,
@@ -77,19 +89,23 @@ def generate_requests(count: int = 24000, seed: int = SEED) -> list[Request]:
                   "finance_db": 5432, "iot_broker": 8883}[resource],
             device_compliant=rng.random() < 0.88,
             mfa=rng.random() < 0.90,
-            risk=round(rng.random(), 6),
+            risk=observed_risk,
             business_hours=rng.random() < 0.85,
             token_valid=rng.random() < 0.97,
             payload=payload,
             malicious=malicious,
+            true_risk=round(true_risk, 6),
+            compromised=compromised,
         ))
     return rows
 
 
 def ground_truth(r: Request) -> bool:
+    """Whether the request should be allowed. Uses hidden attributes
+    (true_risk, compromised) that no policy mode can observe directly."""
     return (r.resource in ROLE_ACCESS[r.role] and r.device_compliant and r.mfa
-            and r.risk < 0.63 and r.business_hours and r.token_valid
-            and not r.malicious)
+            and r.true_risk < 0.63 and r.business_hours and r.token_valid
+            and not r.malicious and not r.compromised)
 
 
 def perimeter(r: Request) -> bool:
@@ -244,12 +260,14 @@ def run(output: Path, requests: int = 24000, seed: int = SEED,
         "study": "ztfire_thesis_methodology_independent_reconstruction",
         "status": "reconstruction_not_original_source_reproduction",
         "seed": seed, "security_requests": len(rows),
+        "assumptions": {"risk_noise_sd": RISK_NOISE_SD, "compromised_share": COMPROMISED_SHARE},
         "timing_requests": len(timingset), "timing_repetitions": timing_repeats,
         "security_effectiveness": security, "policy_timing": timing,
         "rule_lookup_scalability": lookup, "software_data_path": datapath,
         "paired_t_statistics_vs_perimeter": stats,
         "limitations": [
             "Synthetic dataset and policy implementation reconstructed from thesis prose.",
+            "Ground truth uses hidden true risk and a 3% stolen-credential share; the noise level (SD 0.10) and share are reconstruction assumptions, not thesis parameters.",
             "No original source archive or raw thesis CSVs were recovered.",
             "Python timings are environment-dependent and are not firewall appliance throughput.",
             "Data-path scan is a Python microbenchmark, not Suricata or NIC throughput.",
