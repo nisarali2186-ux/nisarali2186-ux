@@ -9,7 +9,7 @@ Last reviewed 18 December 2026. The detailed history of audits is in
 |---|---|---|---|
 | Federated IoT IDS | Preprint submitted (Dec 2026) | Code and archived results on [Zenodo](https://doi.org/10.5281/zenodo.25369474) | Fresh full rerun on CIC-IoT2023; preprint screening |
 | ZTFire-OSS | Thesis completed; journal manuscript submitted (Dec 2026) | Independent reference engine and reconstruction, 22 tests in CI; ground truth independent of the policy | Recover original source and raw data |
-| EAGLE-SDN | Under journal review | Description only (double-blind review) | Editorial decision; licence audit; full 10,200-run reproduction; versioned release with DOI |
+| EAGLE-SDN | Under journal review (double-blind) | Code and per-seed results (10,200 runs, fully re-run) on [Zenodo](https://doi.org/10.5281/zenodo.25393979); manuscript withheld during review; InSDN data not redistributed | Editorial decision |
 | ORBIT-X | Manuscript submitted (Aug 2026) | Description only | Recover simulator, seeds and raw results |
 | TRACE-IDS | Study completed | Description only | Recover implementation, dataset provenance and evaluation outputs |
 | Sindhi chatbot | Academic project (2024) | Description only | Recover source, data and evaluation |

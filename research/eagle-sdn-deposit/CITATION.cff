@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Complete human author metadata and DOI after verification and repository publication."
+message: "Superseded pre-publication draft. Cite the published record instead: research/eagle-sdn-v2/CITATION.cff, doi:10.5281/zenodo.25393979."
 title: "EAGLE-SDN: A Transparent Entropy-Guided Multipath Control Loop for DDoS-Resilient Software-Defined Networks"
 type: software
 repository-code: "https://github.com/nisarali2186-ux/nisarali2186-ux"

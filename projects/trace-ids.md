@@ -1,7 +1,7 @@
 # TRACE-IDS — Flow-Based Intrusion Detection
 
 **Category:** Network security and intrusion detection  
-**Status:** Project recorded as completed and prepared for submission.
+**Status:** Study completed; source code, data and manuscript are still being recovered.
 
 ## Overview
 

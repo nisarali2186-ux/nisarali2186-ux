@@ -2,7 +2,7 @@
 
 Chronological record of audits and changes, moved here from `projects/release-readiness.md` on 18 December 2026 so that page can stay a short public status summary. Entries are kept as written at the time; later entries supersede earlier ones.
 
-### Current audit result
+### EAGLE-SDN source package audit — 18 December 2026 (superseded by the full rerun below)
 
 The Drive search located one complete anonymized EAGLE-SDN source/results package. The supplied LaTeX compiled locally into a 9-page PDF; minor layout warnings remain. The 1,000-run core output regenerated and matched all cached numerical metrics exactly, and `validate.py` passed. The follow-up script produced a 1,000-row output and verification record. The full `run_all.py` run exceeded the five-minute execution window during the residual sweep, so the 6,600 residual and 1,600 sensitivity runs were not newly reproduced. The local environment (Python 3.13.5 / NetworkX 3.6.1) differs from the pinned environment (Python 3.12.14 / NetworkX 3.7). The archive reports detector recall of 3/29 (10.34%), uses idealized labelled attack information, and reports delay as a heuristic proxy rather than packet-level measurement. The included InSDN dataset is marked CC BY-NC 4.0, so it must not be redistributed without licence review. The other project files reviewed in Drive were thesis/CV/manuscript documentation rather than verified complete source archives. A full Drive-wide inventory is not implied by keyword searches; additional folders or differently named archives may still exist.
 
@@ -26,3 +26,13 @@ The first CI run exposed a modelling defect: perimeter and microsegmentation had
 Prepared a clean deposit candidate with anonymous manuscript PDF, LaTeX source, code, archived results, audit report, SHA-256 manifest, CITATION.cff and Zenodo metadata draft. The third-party InSDN dataset archive was excluded because the supplied notice identifies it as CC BY-NC 4.0; its attribution/licence notice remains. A matching metadata/checklist directory was committed under `research/eagle-sdn-deposit/`.
 
 **Not yet published:** no Zenodo DOI has been minted and no journal submission has been made. The current manuscript remains anonymous and needs human confirmation of complete author list/order, affiliations, corresponding author, contributions, funding, conflicts, data/ethics statements and final AI-assistance disclosure. These must not be guessed from the profile. The connected tools available in this session do not provide a Zenodo deposit/upload action or GitHub Release-asset publishing action, so the package is prepared but not uploaded to Zenodo. No journal has been selected or submitted.
+
+
+### EAGLE-SDN published on Zenodo — 18 December 2026
+
+The deposit-preparation notes above are superseded. Code and per-seed results (v2.0.0, no manuscript, no InSDN data) were published on Zenodo with Nisar Ali as sole author: [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) (concept DOI 10.5281/zenodo.25393978). Before release all 10,200 runs and the follow-up studies were re-run in full and matched the archive; see [research/eagle-sdn-v2/VERIFICATION.md](../research/eagle-sdn-v2/VERIFICATION.md). The manuscript remains under double-blind journal review. The Federated IoT IDS record (doi:10.5281/zenodo.25369474) is a separate artefact.
+
+
+### Final portfolio consistency review — 18 December 2026
+
+Checked the profile README, project pages, release-status table, portfolio site and citation files against each other. Corrected stale EAGLE-SDN text (site card said code was withheld; release table listed the reproduction and DOI as outstanding; project page still carried the superseded partial-rerun notes) and toned down the TRACE-IDS status, which claimed a submission-ready state that no recovered record supports. All relative links resolve. No result, authorship or publication status was added beyond what the records show.
