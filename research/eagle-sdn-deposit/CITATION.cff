@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Complete human author metadata and DOI after verification and repository publication."
+title: "EAGLE-SDN: A Transparent Entropy-Guided Multipath Control Loop for DDoS-Resilient Software-Defined Networks"
+type: software
+repository-code: "https://github.com/nisarali2186-ux/nisarali2186-ux"
+abstract: "Research artifact accompanying an anonymous manuscript on an entropy-guided multipath control loop for DDoS-resilient software-defined networks. Contains simulation code, archived experiment outputs, validation scripts and manuscript sources. The model is a conditional fluid-model simulation, not a live OpenFlow deployment."
+keywords:
+  - software-defined networking
+  - DDoS mitigation
+  - multipath routing
+  - entropy
+  - traffic engineering
