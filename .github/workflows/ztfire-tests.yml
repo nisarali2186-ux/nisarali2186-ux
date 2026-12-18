@@ -26,5 +26,10 @@ jobs:
       - run: pip install -r requirements.txt
       - run: pip install -e .
       - run: pytest
-      - run: python -m ztfire.benchmark --requests 10000 --seed 42 --output /tmp/ztfire-benchmark.json
-      - run: cat /tmp/ztfire-benchmark.json
+      - run: python -m ztfire.benchmark --requests 10000 --seed 42 --output results/benchmark.json
+      - run: cat results/benchmark.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ztfire-synthetic-benchmark
+          path: ztfire-oss/results/benchmark.json
+          if-no-files-found: error
