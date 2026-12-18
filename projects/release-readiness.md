@@ -33,3 +33,8 @@ The GitHub Actions run for commit `9797c60cfc34310538614106796337661ff5747c` com
 Initial generated metrics show the four modes execute and produce distinct zero-trust results. The perimeter and microsegmentation modes currently produce identical classifications under this reconstructed request generator, so the microsegmentation model and dataset topology need refinement before drawing comparative conclusions. All performance numbers are environment-specific synthetic Python measurements, not physical firewall throughput. The artifact is retained by GitHub until 18 March 2027.
 
 The GitHub profile README was also updated with the user's education and professional experience: M.Sc. Computer Engineering (Computer Networks), SSUET (8 September 2026); B.E. Telecommunication Engineering, DUET (2024); Network Administrator Engineer at Microlinks (August 2023–present); PTCL trainee (February–March 2023); Radio Pakistan intern (December 2021–January 2022).
+
+
+## Follow-up model refinement — 18 December 2026
+
+The first CI run exposed a modelling defect: perimeter and microsegmentation had identical classifications because the generated dataset only used a single generic internal zone. The reconstruction now generates distinct corp, research, finance, IoT, and guest source zones and applies an explicit zone-to-service allow-list for microsegmentation. A regression test now asserts that microsegmentation allows fewer requests than the coarse perimeter model. This is a methodology refinement, not a thesis result. The updated commit is awaiting a fresh GitHub Actions run; the earlier successful CI run applies to the previous implementation only.
