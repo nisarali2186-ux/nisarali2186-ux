@@ -56,6 +56,9 @@ A centralized operations-monitoring architecture for observing multiple client e
 **Operational safety principle:** monitoring should observe production systems without becoming part of their critical application path. Client onboarding requires security review, approved connectivity, and measured load validation.
 
 ### ZTFire-OSS — Zero-Trust Microsegmentation
+
+A new standalone reference policy-engine implementation, synthetic benchmark, test suite and GitHub Actions workflow are available in [ztfire-oss/](ztfire-oss/README.md). This is separate from the original thesis experiment reproduction.
+
 M.Sc. thesis and prototype exploring contextual authorization, least-privilege segmentation, identity integration, secure transport, threat inspection, and monitoring. The research evaluates 24,000 synthetically labelled access requests. Software microbenchmarks are not represented as physical firewall throughput.
 
 ### EAGLE-SDN — Entropy-Aware Multipath Control
