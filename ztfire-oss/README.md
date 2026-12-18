@@ -35,6 +35,7 @@ The run writes JSON plus `security_metrics.csv` and `rule_lookup.csv` in the res
 
 The request generator uses the probabilities and policy parameters recovered from the thesis text. Details not fully specified in the thesis have to be reconstructed and are explicitly treated as assumptions. The output is a new measurement of this implementation and environment.
 
+- The zero-trust mode checks the same attributes that define the synthetic ground truth, so its recall is 1.0 by construction. Zero-trust exposure figures from this reconstruction measure the generator, not the policy, and must not be cited as thesis evidence until ground truth is defined independently.
 - Do not compare new timing values as if they must equal thesis-reported microsecond figures.
 - Python software data-path measurements are not OPNsense, Suricata, NIC, or physical firewall throughput.
 - A synthetic labelled dataset is not real production traffic.

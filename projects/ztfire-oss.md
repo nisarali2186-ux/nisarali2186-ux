@@ -2,7 +2,7 @@
 
 **Category:** Network security research and prototype  
 **Context:** M.Sc. thesis, Computer Engineering (Computer Networks)  
-**Status:** Thesis/prototype completed; publication and artifact release require final rights, source, and reproducibility checks.
+**Status:** M.Sc. thesis completed (2026); journal manuscript submitted December 2026. Original source archive not yet recovered; an independent reference implementation is published in [`ztfire-oss/`](../ztfire-oss/README.md).
 
 ## Overview
 
@@ -20,6 +20,17 @@ The documented design includes a contextual policy service, Keycloak, FreeRADIUS
 ## Important interpretation
 
 The reported microbenchmark and in-memory processing values are software measurements. They must not be interpreted as physical firewall throughput or as a guarantee of production performance. Hardware-based and long-duration validation are identified as further work.
+
+## Known limitation of the current reconstruction
+
+In the reconstruction, the zero-trust decision checks the same attributes that
+define the synthetic ground truth (role permission, device compliance, MFA,
+risk threshold, valid token). Its zero-trust recall is therefore 1.0 **by
+construction**, and its headline zero-trust exposure figures measure the request
+generator rather than the policy. They must not be cited as evidence for the
+thesis claims. Fixing this needs a ground truth defined independently of the
+policy (for example hidden attributes, label noise or scripted attack
+scenarios).
 
 ## Reproducibility status
 

@@ -1,7 +1,7 @@
 # ORBIT-X — Explainable Contextual-Bandit Routing
 
 **Category:** Non-terrestrial networks and intelligent routing  
-**Status:** Research manuscript submitted and under peer review (per project records).
+**Status:** Manuscript submitted to a journal (August 2026); review outcome pending. Not accepted or published.
 
 ## Overview
 
@@ -19,4 +19,4 @@ The research direction considers how contextual network conditions can inform ro
 
 ## Artifact status
 
-The available project records provide a research summary but not a verified source-code archive, dataset, experiment seeds, or full reproducibility package. This page is descriptive only. The under-review manuscript is not reproduced here.
+The simulator source, seeds and raw results have not yet been recovered, so no implementation or numerical results are published here. This page is descriptive only, and the submitted manuscript is not reproduced.

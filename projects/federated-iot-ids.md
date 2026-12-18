@@ -1,67 +1,64 @@
 # Lightweight Federated Intrusion Detection for IoT Edge Networks
 
-**Category:** Federated learning, IoT security, edge intrusion detection  
-**Status:** Research manuscript draft; implementation and independent reproduction package not verified as publicly available.
+**Category:** Federated learning, IoT security, edge intrusion detection
+**Status:** Preprint submitted (Preprints.org, December 2026); code and the 276-run results table published on Zenodo (per-run files not yet included).
+**DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473))
 
 ## Research question
 
-How can a lightweight federated intrusion detector balance non-IID client data, poisoning resilience, communication cost, and edge-device constraints without relying on expensive cryptographic aggregation?
+Can a lightweight federated intrusion detector balance non-IID client data,
+poisoning resilience, communication cost and edge constraints without
+expensive cryptographic aggregation?
 
-## Proposed method
+## Method
 
-The manuscript draft describes a framework combining:
-- A lightweight one-dimensional CNN for flow-level features.
-- Class-balanced local training and a proximal regularization term.
-- Update norm clipping and trimmed-mean aggregation.
-- Top-k sparsification and 8-bit quantization.
-- Optional differential privacy.
+```mermaid
+flowchart LR
+    C1["Client 1<br/>1D-CNN, class-balanced loss,<br/>FedProx term"] -->|"top-k + 8-bit update"| S
+    C2["Client 2"] -->|update| S
+    CN["Client 20"] -->|update| S
+    S["Server<br/>norm clipping →<br/>coordinate-wise trimmed mean (ρ = 0.2)"] -->|global model| C1 & C2 & CN
+```
 
-## Reported draft evaluation
+- Lightweight one-dimensional CNN on CIC-IoT2023 flow features.
+- Class-balanced local loss and a FedProx proximal term.
+- Median-norm update clipping and coordinate-wise trimmed-mean aggregation.
+- Top-k sparsification and 8-bit quantization; optional differential privacy (Opacus).
+- Implemented with Flower and PyTorch.
 
-The manuscript reports experiments on a class-balanced CIC-IoT2023 sample of 279,486 flows, using 20 clients, 20 communication rounds, and six random seeds. It reports:
-- Centralized macro-F1: 0.704.
-- At Dirichlet 0.1, proposed method macro-F1: 0.473 versus 0.412 for FedAvg.
-- At 20% malicious clients, the proposed method's macro-F1 decreases by 6.8 points in the described attacks.
-- Top-k sparsification with 32-bit values reduces upload size by 5x at a reported 0.47-point macro-F1 cost; the draft states 8-bit quantization reduces upload size by 8x.
+## Results (CIC-IoT2023 sample, 20 clients, 20 rounds, 6 seeds, 276 runs)
 
-These are manuscript-reported results, not independently reproduced in this repository.
+| Setting | FedAvg macro-F1 | Proposed macro-F1 |
+|---|---|---|
+| IID | 0.680 ± 0.005 | 0.670 ± 0.002 |
+| Dirichlet α = 0.1 (severe skew) | 0.412 ± 0.062 | 0.473 ± 0.019 |
+| 20% model-poisoning clients (α = 0.5) | 0.138 ± 0.178 | 0.567 ± 0.040 |
 
-## Manuscript audit (18 December 2026)
+Centralized reference: 0.704 ± 0.005. Top-k (0.1) with 32-bit values cut upload
+size 5.0× for a 0.47-point macro-F1 loss.
 
-The Drive search located the Word manuscript draft but did not locate an accompanying code/results ZIP, trained weights, run logs, or Raspberry Pi measurement archive. The draft is not submission-ready as currently written. Specific blockers include:
+Pre-registered hypotheses: H1 (close ≥ 50% of the non-IID gap) and H2 (< 5-point
+drop at 20% attackers) were **not supported**; H3 (≥ 4× smaller upload with
+< 2-point loss) was supported. The no-attack false-positive rate (0.435) is too
+high for unattended deployment, and Wilcoxon tests over six seeds were not
+significant at p < 0.05. These negative results are reported in the paper.
 
-- The abstract and results describe six seeds, while the statistical protocol says five seeds.
-- The contributions section promises two datasets and physical Raspberry Pi measurements, but the results and limitations explicitly say Edge-IIoTset and Raspberry Pi experiments were not run.
-- The paper describes a unified protocol and open-source release as contributions, but its Data and Code Availability section still contains `[Add repository link.]` and says code will be released on acceptance.
-- The ethics/conflict statement says `[Confirm and edit.]`, and acknowledgments still contain `[Add funding and supervisor acknowledgments.]`.
-- The literature review itself instructs the author to refresh recent work and verify publisher metadata. It also notes that several references are not yet verified against full texts/publisher records.
-- The paper reports a high no-attack false-positive rate (0.4349), severe-skew performance below its stated success criterion, and no statistically significant improvement under the reported six-seed tests. These negative findings must remain visible rather than being removed for presentation.
+## Reproducibility
 
-These issues need reconciliation against the actual experiment logs and source code before the paper is submitted or results are advertised as reproducible.
+- **Archived check (18 Dec 2026):** re-running `make_tables.py` on the 276
+  archived per-run files reproduced every results table byte-for-byte.
+- **Fresh pipeline check:** a 132-run synthetic smoke sweep completed with no
+  failures. It shows the pipeline runs; its numbers are not results.
+- **Not yet done:** a fresh full rerun on CIC-IoT2023 (several CPU hours, dataset
+  downloaded from the Canadian Institute for Cybersecurity).
+- The code review found standard per-class Dirichlet partitioning (minimum 20
+  samples per client), scaling and imputation fitted on training data only, and
+  no train/test leakage.
 
-## Explicit limitations in the manuscript
+## Limitations
 
-- Edge-IIoTset experiments were not run.
-- Raspberry Pi latency, memory, and energy measurements were not run.
-- The draft reports a false-positive rate of 0.43 in the no-attack condition, which is too high for unattended deployment.
-- Statistical tests with six seeds did not reach the stated p < 0.05 threshold.
-- The manuscript itself contains unresolved pre-submission tasks, including reference verification, author statements, acknowledgments, and a code repository link.
+Edge-IIoTset experiments and Raspberry Pi latency, memory and energy
+measurements were **not** run. The CIC-IoT2023 data are not redistributed;
+obtain them from the original source and cite it.
 
-## Release and reproducibility status
-
-A Word manuscript draft was located in the author's connected Drive. No corresponding verified source archive, trained weights, raw run outputs, dataset-processing scripts, or Raspberry Pi measurements were located during the Drive review.
-
-Accordingly, this page records the research direction and draft-reported findings only. It does not claim that the implementation is complete, that the results have been independently reproduced, or that the manuscript has been accepted or published.
-
-## Next release requirements
-
-1. Recover the exact source, configuration, raw logs, and six-seed outputs used for the draft.
-2. Resolve the five-versus-six-seed inconsistency from the run records and update every table and statement consistently.
-3. Verify dataset sampling, source-file split logic, feature preprocessing, client partitions, and leakage controls.
-4. Re-run the reported experiments and retain raw outputs; do not fabricate missing runs.
-5. Reframe uncompleted contributions: remove or clearly mark Edge-IIoTset and Raspberry Pi work as future work unless actually measured.
-6. Verify every reference against publisher records and current literature; confirm the ethics/conflict and funding/acknowledgment statements.
-7. Replace the repository-link placeholder only after a tested, licensed source release exists.
-8. Publish code, data-generation scripts, environment lockfile, and results with a clear license only after provenance and privacy checks.
-
-No private traffic, client data, credentials, or employer systems are included.
+Code licence: MIT. Archived results and text: CC BY 4.0.
