@@ -28,6 +28,10 @@ Python 3.10+ is required.
 
 This is a policy-decision demonstration, not a firewall, VPN gateway, identity provider, or production authorization service. Do not connect it to client systems or use it to enforce access without threat modelling, independent security review, integration testing, and operational controls.
 
+## Continuous integration
+
+GitHub Actions runs the pytest suite and a deterministic 10,000-request synthetic benchmark on changes to this directory. The benchmark JSON is retained as a workflow artifact. A successful CI run verifies this reference implementation only; it does not reproduce the thesis experiments.
+
 ## Reproducibility
 
 The benchmark generates synthetic requests with a fixed seed. Results describe this local Python policy evaluator only; they are not network throughput, firewall performance, or the original thesis's reported results.
