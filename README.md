@@ -21,6 +21,21 @@ I work across enterprise networking, Linux and Windows infrastructure, Oracle da
 
 **Master's thesis:** *ZTFire-OSS: A Reproducible Open-Source Zero-Trust Microsegmentation Framework with Contextual Policy Evaluation.*
 
+## Professional Experience
+
+### Network Administrator Engineer — Microlinks (Pvt.) Limited
+**August 2023 – Present**
+
+- Administer enterprise network and server infrastructure, including routing, switching, VPNs, firewalls, and secure connectivity.
+- Support Linux and Windows Server environments, virtualization, and application hosting.
+- Operate and troubleshoot Oracle Database and Oracle Forms/Reports middleware environments.
+- Build infrastructure monitoring and observability using Prometheus and Grafana.
+- Develop automation and integration utilities using Python, Bash, PowerShell, PHP, and Node.js.
+
+### Earlier Technical Experience
+- **PTCL — Trainee:** February–March 2023.
+- **Radio Pakistan — Intern:** December 2021–January 2022.
+
 ## Professional Focus
 
 - Enterprise network administration: routing, switching, VLANs, LAN/WAN, VPNs, firewalls, and secure remote access.
