@@ -35,6 +35,7 @@ The run writes JSON plus `security_metrics.csv` and `rule_lookup.csv` in the res
 
 The request generator uses the probabilities and policy parameters recovered from the thesis text. Details not fully specified in the thesis have to be reconstructed and are explicitly treated as assumptions. The output is a new measurement of this implementation and environment.
 
+- Ground truth uses hidden attributes (true risk, stolen-credential sessions) that the policy modes cannot read, so zero-trust results are not correct by construction. The noise level and stolen-credential share are reconstruction assumptions, and outputs must not be cited as thesis evidence.
 - Do not compare new timing values as if they must equal thesis-reported microsecond figures.
 - Python software data-path measurements are not OPNsense, Suricata, NIC, or physical firewall throughput.
 - A synthetic labelled dataset is not real production traffic.

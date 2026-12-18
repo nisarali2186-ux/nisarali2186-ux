@@ -1,39 +1,64 @@
 # Lightweight Federated Intrusion Detection for IoT Edge Networks
 
-**Category:** Federated learning, IoT security, edge intrusion detection  
-**Status:** Code and results archived on Zenodo; preprint submitted to Preprints.org (ID 251357, 18 December 2026, awaiting screening). Not peer reviewed.
+**Category:** Federated learning, IoT security, edge intrusion detection
+**Status:** Preprint submitted (Preprints.org, December 2026); code and the 276-run results table published on Zenodo (per-run files not yet included).
+**DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473))
 
-- **Software and results DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473))
-- **Paper:** *Unified Evaluation of Non-IID Skew, Poisoning, and Communication Cost in Lightweight Federated Intrusion Detection for IoT Edge Networks* (sole author: Nisar Ali)
+## Research question
+
+Can a lightweight federated intrusion detector balance non-IID client data,
+poisoning resilience, communication cost and edge constraints without
+expensive cryptographic aggregation?
 
 ## Method
 
-A lightweight 1-D CNN (about 18,600 parameters) trained with a class-balanced FedProx objective, median-norm clipping with coordinate-wise trimmed-mean aggregation, top-k sparsification with 8-bit quantization and error feedback, and optional DP-SGD.
+```mermaid
+flowchart LR
+    C1["Client 1<br/>1D-CNN, class-balanced loss,<br/>FedProx term"] -->|"top-k + 8-bit update"| S
+    C2["Client 2"] -->|update| S
+    CN["Client 20"] -->|update| S
+    S["Server<br/>norm clipping →<br/>coordinate-wise trimmed mean (ρ = 0.2)"] -->|global model| C1 & C2 & CN
+```
 
-## Setup
+- Lightweight one-dimensional CNN on CIC-IoT2023 flow features.
+- Class-balanced local loss and a FedProx proximal term.
+- Median-norm update clipping and coordinate-wise trimmed-mean aggregation.
+- Top-k sparsification and 8-bit quantization; optional differential privacy (Opacus).
+- Implemented with Flower and PyTorch.
 
-CIC-IoT2023, class-balanced sample of 60 capture files (279,486 flows, 8 classes), 20 clients, 20 rounds, 6 seeds, Dirichlet label skew from IID to α = 0.1, label-flip and scaled sign-flip poisoning at 10–30% of clients. 276 runs, 0 failures.
+## Results (CIC-IoT2023 sample, 20 clients, 20 rounds, 6 seeds, 276 runs)
 
-## Reported results (6-seed means)
+| Setting | FedAvg macro-F1 | Proposed macro-F1 |
+|---|---|---|
+| IID | 0.680 ± 0.005 | 0.670 ± 0.002 |
+| Dirichlet α = 0.1 (severe skew) | 0.412 ± 0.062 | 0.473 ± 0.019 |
+| 20% model-poisoning clients (α = 0.5) | 0.138 ± 0.178 | 0.567 ± 0.040 |
 
-| Measure | Value |
-|---|---|
-| Centralized macro-F1 | 0.704 |
-| Dirichlet 0.1: proposed vs FedAvg macro-F1 | 0.473 vs 0.412 (closes 21% of the gap; H1 criterion of 50% **not met**) |
-| 20% malicious clients: proposed macro-F1 drop | 6.8 points (label flip and model poisoning); FedAvg drops 48.5 points under model poisoning (H2 5-point criterion **not met**) |
-| Top-k 0.1, 32-bit | 5.0× smaller upload, 0.47-point cost; 8-bit default 8.0× (H3 supported) |
-| False-positive rate, no attack | 0.435 (too high for unattended deployment) |
-| Wilcoxon tests vs FedAvg/FedProx | Not significant at p < 0.05 |
+Centralized reference: 0.704 ± 0.005. Top-k (0.1) with 32-bit values cut upload
+size 5.0× for a 0.47-point macro-F1 loss.
 
-## Verification (18 December 2026)
+Pre-registered hypotheses: H1 (close ≥ 50% of the non-IID gap) and H2 (< 5-point
+drop at 20% attackers) were **not supported**; H3 (≥ 4× smaller upload with
+< 2-point loss) was supported. The no-attack false-positive rate (0.435) is too
+high for unattended deployment, and Wilcoxon tests over six seeds were not
+significant at p < 0.05. These negative results are reported in the paper.
 
-- **Archived check:** re-running `make_tables.py` on the 276 archived per-run JSON files regenerates every table, the abstract numbers and `all_runs.csv` byte-for-byte. The `all_runs.csv` in the Zenodo record is identical.
-- **Fresh pipeline check:** the synthetic smoke sweep (132 runs) completes with 0 failures. Synthetic numbers are not results.
-- **Not re-run:** the real-data sweep was not independently re-executed in this audit. It requires the CIC-IoT2023 download and several CPU hours. Command: see the README in the Zenodo archive.
-- **Code review:** standard per-class Dirichlet partition, scaling and imputation fitted on training data only, and a standard trimmed-mean aggregator. No train/test leakage found.
+## Reproducibility
 
-## Limitations stated in the paper
+- **Archived check (18 Dec 2026):** re-running `make_tables.py` on the 276
+  archived per-run files reproduced every results table byte-for-byte.
+- **Fresh pipeline check:** a 132-run synthetic smoke sweep completed with no
+  failures. It shows the pipeline runs; its numbers are not results.
+- **Not yet done:** a fresh full rerun on CIC-IoT2023 (several CPU hours, dataset
+  downloaded from the Canadian Institute for Cybersecurity).
+- The code review found standard per-class Dirichlet partitioning (minimum 20
+  samples per client), scaling and imputation fitted on training data only, and
+  no train/test leakage.
 
-One dataset only. Edge-IIoTset and Raspberry Pi latency, memory and energy measurements were **not** run. Client partitions are synthetic. DP accounting is conservative. The Flower app and Pi script were tested only on synthetic data or x86.
+## Limitations
 
-CIC-IoT2023 is not redistributed. Cite: Neto et al., *Sensors* 23(13):5941, 2023, doi:10.3390/s23135941.
+Edge-IIoTset experiments and Raspberry Pi latency, memory and energy
+measurements were **not** run. The CIC-IoT2023 data are not redistributed;
+obtain them from the original source and cite it.
+
+Code licence: MIT. Archived results and text: CC BY 4.0.

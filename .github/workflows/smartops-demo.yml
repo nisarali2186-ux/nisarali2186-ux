@@ -1,0 +1,44 @@
+name: SmartOps demo
+
+on:
+  push:
+    paths: ["smartops-demo/**", ".github/workflows/smartops-demo.yml"]
+  pull_request:
+    paths: ["smartops-demo/**", ".github/workflows/smartops-demo.yml"]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: smartops-demo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q tests
+      - name: promtool check config and rules
+        run: |
+          docker run --rm -v "$PWD/prometheus:/etc/prometheus:ro" --entrypoint promtool prom/prometheus:v3.1.0 check config /etc/prometheus/prometheus.yml
+          docker run --rm -v "$PWD/prometheus:/etc/prometheus:ro" --entrypoint promtool prom/prometheus:v3.1.0 check rules /etc/prometheus/rules/smartops-alerts.yml
+      - name: amtool check-config
+        run: docker run --rm -v "$PWD/alertmanager:/cfg:ro" --entrypoint amtool prom/alertmanager:v0.28.0 check-config /cfg/alertmanager.yml
+      - name: Bring up the stack and check every target is healthy
+        env:
+          GRAFANA_ADMIN_PASSWORD: ci-only-not-secret
+        run: |
+          docker compose up -d --build
+          for i in $(seq 1 30); do
+            down=$(curl -s localhost:9090/api/v1/targets | python3 -c "import json,sys;t=json.load(sys.stdin)['data']['activeTargets'];print(sum(x['health']!='up' for x in t) if t else 99)")
+            [ "$down" = "0" ] && echo "all targets up" && break
+            sleep 5
+          done
+          [ "$down" = "0" ]
+          curl -sf -u admin:ci-only-not-secret "localhost:3000/api/dashboards/uid/smartops-demo-overview" > /dev/null
+      - if: always()
+        run: docker compose logs --no-color | tail -100
+      - if: always()
+        run: docker compose down -v

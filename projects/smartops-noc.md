@@ -19,13 +19,17 @@ Provide a single operations view for observing multiple client environments: hos
 
 ## Operating principles
 
-1. Monitoring is not part of the client trading application's critical path.
+1. Monitoring is never part of a monitored application's critical path.
 2. Prefer existing telemetry and narrowly scoped read-only collection.
-3. No trading transactions, business-data modification, or production service restarts.
+3. No business transactions, data modification, or production service restarts.
 4. Do not expose database listener ports to the public internet.
 5. Client connectivity must be explicitly approved and isolated.
 6. Set conservative scrape intervals, timeouts, and resource limits.
 7. Test monitoring failure isolation before production onboarding.
+
+## Runnable demonstration
+
+A self-contained version of this architecture with synthetic data, alert rules, a provisioned Grafana dashboard, tests and CI is in [`smartops-demo/`](../smartops-demo/README.md).
 
 ## Production safety boundary
 
