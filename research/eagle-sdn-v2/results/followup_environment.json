@@ -1,0 +1,8 @@
+{
+  "python": "3.12.14",
+  "networkx": "3.6.1",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "default_200_runs_match_archived_metrics": true,
+  "created": "2026-11-29"
+}
