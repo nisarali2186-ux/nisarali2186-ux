@@ -35,8 +35,9 @@ def test_paired_t_statistic():
     assert paired_t_statistic([2, 3, 4], [1, 2, 3]) == float("inf")
 
 
-def test_microsegmentation_is_more_restrictive_than_perimeter():
+def test_microsegmentation_is_a_strict_subset_of_perimeter_access():
     rows = generate_requests(24000, 2024)
-    perimeter_allowed = sum(perimeter(row) for row in rows)
-    micro_allowed = sum(microsegment(row) for row in rows)
-    assert micro_allowed < perimeter_allowed
+    # The two policies can allow the same number of requests while allowing
+    # different requests. Compare the actual decisions, not aggregate counts.
+    assert all(not microsegment(row) or perimeter(row) for row in rows)
+    assert any(perimeter(row) and not microsegment(row) for row in rows)
