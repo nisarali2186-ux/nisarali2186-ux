@@ -33,3 +33,10 @@ def test_microsegmentation_is_independent_of_identity():
 
 def test_paired_t_statistic():
     assert paired_t_statistic([2, 3, 4], [1, 2, 3]) == float("inf")
+
+
+def test_microsegmentation_is_more_restrictive_than_perimeter():
+    rows = generate_requests(24000, 2024)
+    perimeter_allowed = sum(perimeter(row) for row in rows)
+    micro_allowed = sum(microsegment(row) for row in rows)
+    assert micro_allowed < perimeter_allowed
