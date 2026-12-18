@@ -1,14 +1,33 @@
 # Nisar Ali
 
-**Network Engineer | IT Infrastructure & Systems Administrator | Monitoring & Automation**
+**Network Engineer | IT Infrastructure & Systems Administrator | Computer & Network Engineering**
 
-I design, operate, and troubleshoot reliable IT infrastructure across Linux and Windows environments, enterprise networks, databases, and application platforms. My interests include infrastructure observability, secure network connectivity, systems automation, and resilient service operations.
+I work across enterprise networking, Linux and Windows infrastructure, Oracle database and middleware platforms, and infrastructure observability. My engineering interests include secure connectivity, network security, monitoring, automation, and resilient systems.
 
-- **Focus:** Network administration, Linux/Windows servers, Oracle infrastructure, monitoring, automation
-- **Based in:** Karachi, Pakistan
-- **Email:** nisarali2186@gmail.com
+- **Location:** Karachi, Pakistan
+- **Email:** [nisarali2186@gmail.com](mailto:nisarali2186@gmail.com)
+- **LinkedIn:** [linkedin.com/in/engr-nisar-ali-7629a9419](https://www.linkedin.com/in/engr-nisar-ali-7629a9419/)
+- **ORCID:** [0009-0003-2308-8041](https://orcid.org/0009-0003-2308-8041)
+- **GitHub:** [@nisarali2186-ux](https://github.com/nisarali2186-ux)
 
 ---
+
+## Education
+
+| Qualification | Institution | Completion |
+|---|---|---|
+| **M.Sc. Computer Engineering — Computer Networks** | Sir Syed University of Engineering & Technology (SSUET), Karachi | September 2026 |
+| **B.E. Telecommunication Engineering** | Dawood University of Engineering & Technology (DUET), Karachi | September 2024 |
+
+**Master's thesis:** *ZTFire-OSS: A Reproducible Open-Source Zero-Trust Microsegmentation Framework with Contextual Policy Evaluation.*
+
+## Professional Focus
+
+- Enterprise network administration: routing, switching, VLANs, LAN/WAN, VPNs, firewalls, and secure remote access.
+- Linux and Windows Server administration, virtualization, service operations, and troubleshooting.
+- Oracle Database 19c, SQL/PL/SQL, listener and service administration, and Oracle Forms/Reports 12c with WebLogic.
+- Infrastructure observability using Prometheus, Grafana, Node Exporter, Oracle Exporter, and service probes.
+- Automation and integration using Python, Bash, PowerShell, Node.js, PHP, and REST APIs.
 
 ## Technical Skills
 
@@ -26,33 +45,43 @@ I design, operate, and troubleshoot reliable IT infrastructure across Linux and 
 ## Selected Projects
 
 ### SmartOps — Centralized Infrastructure Monitoring
-A monitoring and operations concept for bringing multiple client environments into one central operations view.
+A centralized operations-monitoring architecture for observing multiple client environments through server, database, application, and network service telemetry.
 
-- Centralized visibility of server, database, application, and network service health.
 - Prometheus-based metrics collection and Grafana visualization.
-- Node Exporter for host-level telemetry and Blackbox probes for service reachability.
-- Oracle monitoring through a dedicated exporter and appropriately restricted monitoring credentials.
-- Alerting, incident evidence, and operational dashboards.
+- Host telemetry using Node Exporter and service reachability checks using Blackbox probes.
+- Oracle monitoring through a dedicated exporter and restricted monitoring credentials.
+- Alerting, incident evidence, and consolidated operations dashboards.
 - Designed around least privilege, read-only monitoring, controlled polling, and private connectivity.
 
-**Operational principle:** monitoring should observe production systems without becoming part of their critical application path. Client-side deployment requires security review, approved network rules, and load validation before production rollout.
+**Operational safety principle:** monitoring should observe production systems without becoming part of their critical application path. Client onboarding requires security review, approved connectivity, and measured load validation.
 
-### Oracle Database & Middleware Administration
-Hands-on work with Oracle Database 19c, listener/service configuration, pluggable databases, and Oracle Forms/Reports 12c environments.
+### ZTFire-OSS — Zero-Trust Microsegmentation
+M.Sc. thesis and prototype exploring contextual authorization, least-privilege segmentation, identity integration, secure transport, threat inspection, and monitoring. The research evaluates 24,000 synthetically labelled access requests. Software microbenchmarks are not represented as physical firewall throughput.
 
-### Linux & Windows Server Operations
-Server setup, service troubleshooting, web stack administration, firewall/network diagnostics, and operational automation across enterprise environments.
+### EAGLE-SDN — Entropy-Aware Multipath Control
+Research on multipath control for congestion management and DDoS mitigation in software-defined IoT networks. The manuscript is recorded as submitted and under peer review.
 
-### Application & API Integration
-Practical development and troubleshooting involving Python, Node.js, PHP, REST APIs, Oracle connectivity, and payment integration workflows.
+### ORBIT-X — Explainable LEO Satellite Routing
+Research on explainable contextual-bandit routing for congestion- and link-stability-aware low-Earth-orbit satellite networks. The manuscript is recorded as submitted and under peer review.
+
+### TRACE-IDS — Flow-Based Intrusion Detection
+A network-security study of flow features and anomalous traffic behaviour. Project records describe it as completed and prepared for submission.
+
+### Other Engineering Work
+- [Oracle and Enterprise Systems](projects/oracle-enterprise-systems.md)
+- [pfSense Monitoring Export Analysis](projects/pfsense-monitoring-analysis.md)
+- [Sindhi Language Chatbot](projects/sindhi-chatbot.md)
+
+[**Browse the complete project portfolio →**](projects/README.md)
 
 ## Research Interests
 
-- Network security and Zero Trust architecture
-- Software-defined networking (SDN)
-- 5G/6G and next-generation network infrastructure
-- IoT security and resilient network systems
-- Context-aware and adaptive routing
+- Network security and zero-trust architecture
+- Software-defined networking and network automation
+- IoT and edge security
+- Network telemetry, measurement, and resilience
+- Non-terrestrial networks and adaptive routing
+- Privacy-aware and reproducible systems evaluation
 
 ## Professional Approach
 
@@ -66,7 +95,9 @@ Practical development and troubleshooting involving Python, Node.js, PHP, REST A
 
 ## Connect
 
-- **GitHub:** [@nisarali2186-ux](https://github.com/nisarali2186-ux)
+- **LinkedIn:** [Professional profile](https://www.linkedin.com/in/engr-nisar-ali-7629a9419/)
+- **ORCID:** [Researcher record](https://orcid.org/0009-0003-2308-8041)
 - **Email:** [nisarali2186@gmail.com](mailto:nisarali2186@gmail.com)
+- **GitHub:** [github.com/nisarali2186-ux](https://github.com/nisarali2186-ux)
 
-*This profile summarizes technical areas and project work. Project descriptions are informational; implementation details and production status should be verified against the relevant repositories and environments.*
+*Project descriptions distinguish completed thesis work, ongoing peer review, and projects prepared for submission. Descriptions do not imply that all original source code or datasets are currently released.*
