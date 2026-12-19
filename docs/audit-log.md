@@ -36,3 +36,7 @@ The deposit-preparation notes above are superseded. Code and per-seed results (v
 ### Final portfolio consistency review — 18 December 2026
 
 Checked the profile README, project pages, release-status table, portfolio site and citation files against each other. Corrected stale EAGLE-SDN text (site card said code was withheld; release table listed the reproduction and DOI as outstanding; project page still carried the superseded partial-rerun notes) and toned down the TRACE-IDS status, which claimed a submission-ready state that no recovered record supports. All relative links resolve. No result, authorship or publication status was added beyond what the records show.
+
+### Portfolio review — 19 December 2026
+
+Added the authorization revocation preprint to the website and release table. Linked the monitoring, Oracle and Sindhi projects from the website and the EAGLE-SDN reproduction report from the profile. Distinguished the manuscript submissions from archived software and datasets. Checked the profile’s project links, PDF, dashboard screenshots and referenced repository files. No operational exports or journal supplements were added.
