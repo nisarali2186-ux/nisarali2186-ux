@@ -25,6 +25,7 @@ and clearly separating what was measured from what was simulated.
 
 | Project | Area | Status | Artefacts |
 |---|---|---|---|
+| **Bounding Stale Access After Revocation During Authorization Service Outages** | Authorization caching, network security | Preprint · submitted to the Journal of Network and Systems Management | [PDF](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) · [project page](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/revocation-bounds.md) |
 | **Lightweight Federated Intrusion Detection for IoT Edge Networks** | Federated learning, IoT security | Preprint submitted; code and results table on Zenodo | [Zenodo DOI 10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) · [project page](projects/federated-iot-ids.md) |
 | **ZTFire-OSS** — open-source zero-trust microsegmentation | Zero trust, network security | M.Sc. thesis completed (2026); journal manuscript submitted | [reference implementation](ztfire-oss/README.md) · [project page](projects/ztfire-oss.md) |
 | **EAGLE-SDN** — entropy-guided multipath control for DDoS-resilient SDN | SDN, DDoS mitigation | Manuscript under journal review; code and results on Zenodo | [Zenodo DOI 10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) · [project page](projects/eagle-sdn.md) |
