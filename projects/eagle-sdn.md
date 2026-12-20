@@ -2,7 +2,7 @@
 
 **Category:** Software-defined networking and network security  
 **Author:** Nisar Ali (sole author)  
-**Status:** Manuscript under double-blind journal review (submitted December 2026). Not accepted or published.  
+**Status:** Journal manuscript submitted in December 2026.  
 **Code and results:** [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) (all versions: [10.5281/zenodo.25393978](https://doi.org/10.5281/zenodo.25393978))
 
 ## Overview
@@ -27,13 +27,13 @@ A Python simulation compares the proposed control loop with shortest-path, ECMP,
 Code and per-seed results (no manuscript) were published on Zenodo on
 18 December 2026 with Nisar Ali as sole author:
 [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979).
-The same package is in [research/eagle-sdn-v2](../research/eagle-sdn-v2/README.md).
+[Browse the code and results on GitHub](https://github.com/nisarali2186-ux/eagle-sdn-v2).
 
 Before release, all 10,200 runs plus the follow-up studies were re-run in full
 on 18 December 2026 (Python 3.13, NumPy 2.3.5, NetworkX 3.7); every one of the
 26 result CSVs matched the archive exactly, apart from wall-clock timing
 columns. See [VERIFICATION.md](../research/eagle-sdn-v2/VERIFICATION.md). The
-manuscript itself stays unpublished while it is under double-blind review. The
+public archive excludes the manuscript. The
 InSDN dataset (CC BY-NC 4.0) is not redistributed.
 
 The earlier partial checks (core runs only, LaTeX compile of the anonymous

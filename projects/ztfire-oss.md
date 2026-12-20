@@ -2,7 +2,7 @@
 
 **Category:** Network security research and prototype  
 **Context:** M.Sc. thesis, Computer Engineering (Computer Networks)  
-**Status:** M.Sc. thesis completed (2026); journal manuscript submitted December 2026. Original source archive not yet recovered; an independent reference implementation is published in [`ztfire-oss/`](../ztfire-oss/README.md).
+**Status:** M.Sc. thesis completed (2026); journal manuscript submitted December 2026. Original source archive not yet recovered; an independent reference implementation is published in [the ZTFire-OSS repository](https://github.com/nisarali2186-ux/ztfire-oss).
 
 ## Overview
 

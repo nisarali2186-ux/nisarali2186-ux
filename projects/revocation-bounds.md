@@ -26,6 +26,6 @@ The PDF includes the research methods, AI disclosure and limitations. The separa
 
 ## Suggested citation
 
-Ali, N. (2026). *Bounding Stale Access After Revocation During Authorization Service Outages* [Preprint]. [GitHub](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/revocation-bounds.md).
+Ali, N. (2026). *Bounding Stale Access After Revocation During Authorization Service Outages* [Preprint]. [GitHub](https://github.com/nisarali2186-ux/revocation-bounds).
 
 [Back to the research portfolio](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/README.md#research)

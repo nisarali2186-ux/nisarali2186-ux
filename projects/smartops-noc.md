@@ -29,7 +29,7 @@ Provide a single operations view for observing multiple client environments: hos
 
 ## Runnable demonstration
 
-A self-contained version of this architecture with synthetic data, alert rules, a provisioned Grafana dashboard, tests and CI is in [`smartops-demo/`](../smartops-demo/README.md).
+A self-contained version of this architecture with synthetic data, alert rules, a provisioned Grafana dashboard, automated tests and a setup guide is available in [SmartOps Demo](https://github.com/nisarali2186-ux/smartops-demo).
 
 ## Production safety boundary
 

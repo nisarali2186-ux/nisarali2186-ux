@@ -1,8 +1,10 @@
 # Lightweight Federated Intrusion Detection for IoT Edge Networks
 
 **Category:** Federated learning, IoT security, edge intrusion detection
+
 **Status:** Preprint submitted (Preprints.org, December 2026); code and the 276-run results table published on Zenodo (per-run files not yet included).
-**DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473))
+
+**Software DOI:** [10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473))
 
 ## Research question
 
