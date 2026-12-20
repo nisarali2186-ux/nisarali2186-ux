@@ -40,3 +40,7 @@ Checked the profile README, project pages, release-status table, portfolio site 
 ### Portfolio review — 19 December 2026
 
 Added the authorization revocation preprint to the website and release table. Linked the monitoring, Oracle and Sindhi projects from the website and the EAGLE-SDN reproduction report from the profile. Distinguished the manuscript submissions from archived software and datasets. Checked the profile’s project links, PDF, dashboard screenshots and referenced repository files. No operational exports or journal supplements were added.
+
+### Original profile layout restored — 20 December 2026
+
+Restored the introduction, research interests, publication entries, dashboard and section layout from the profile before the portfolio redesign. Retained the revocation preprint and linked the dedicated EAGLE-SDN repository. The original research files remain available in this repository.
