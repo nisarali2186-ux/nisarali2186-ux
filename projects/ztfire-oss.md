@@ -27,6 +27,10 @@ Earlier versions of the reconstruction checked the same attributes in the zero-t
 
 With seed 2024 and 24,000 requests, unauthorized exposure is 81.5% (perimeter), 27.8% (microsegmentation), 7.4% (zero trust) and 4.6% (zero trust + IPS), and zero-trust recall is 0.929. These are reconstruction outputs on synthetic data and must not be cited as thesis results.
 
+## Multi-seed comparison
+
+The [20-seed benchmark](https://github.com/nisarali2186-ux/ztfire-oss/tree/main/evidence) extends the single-seed example above. Across 480,000 synthetic requests, zero trust allowed 7.48% of unauthorised requests. Adding signature checks lowered this to 4.54% and increased median processing time from 227 to 576 ns per decision on the test host. The generator uses the filter’s signature list, so the improvement depends on that assumption.
+
 ## Reproducibility status
 
 The project records identify a thesis and manuscript, but the complete retained source tree, raw data, execution environment, and experiment seeds have not been deposited in this GitHub repository. Add them only after verifying that the released files reproduce the reported results and contain no secrets.
