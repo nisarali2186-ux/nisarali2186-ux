@@ -25,9 +25,9 @@ and clearly separating what was measured from what was simulated.
 
 | Project | Area | Status | Artefacts |
 |---|---|---|---|
-| **Bounding Stale Access After Revocation During Authorization Service Outages** | Authorization caching, network security | Preprint · submitted to the Journal of Network and Systems Management | [PDF](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) · [project page](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/revocation-bounds.md) |
-| **Lightweight Federated Intrusion Detection for IoT Edge Networks** | Federated learning, IoT security | Preprint submitted; code and results table on Zenodo | [Zenodo DOI 10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) · [project page](projects/federated-iot-ids.md) |
-| **ZTFire-OSS** — open-source zero-trust microsegmentation | Zero trust, network security | M.Sc. thesis completed (2026); journal manuscript submitted | [reference implementation](ztfire-oss/README.md) · [project page](projects/ztfire-oss.md) |
+| **Bounding Stale Access After Revocation During Authorization Service Outages** | Authorization caching, network security | Preprint · submitted to the Journal of Network and Systems Management | [PDF](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) · [project page](https://github.com/nisarali2186-ux/revocation-bounds) |
+| **Lightweight Federated Intrusion Detection for IoT Edge Networks** | Federated learning, IoT security | Preprint submitted; code and results table on Zenodo | [Zenodo DOI 10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) · [project page](https://github.com/nisarali2186-ux/federated-iot-ids) |
+| **ZTFire-OSS** — open-source zero-trust microsegmentation | Zero trust, network security | M.Sc. thesis completed (2026); journal manuscript submitted | [reference implementation](https://github.com/nisarali2186-ux/ztfire-oss) · [project page](projects/ztfire-oss.md) |
 | **EAGLE-SDN** — entropy-guided multipath control for DDoS-resilient SDN | SDN, DDoS mitigation | Manuscript under journal review; code and results on Zenodo | [Code](https://github.com/nisarali2186-ux/eagle-sdn-v2) · [Zenodo DOI 10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) · [project page](projects/eagle-sdn.md) |
 | **ORBIT-X** — explainable contextual-bandit routing for LEO satellites | Non-terrestrial networks | Manuscript submitted (2026) | [project page](projects/orbit-x.md) |
 | **TRACE-IDS** — flow-based intrusion detection | Network security | Study completed; artefacts being recovered | [project page](projects/trace-ids.md) |
@@ -49,8 +49,8 @@ non-terrestrial networks · reproducible systems evaluation.
 
 | Project | What it shows |
 |---|---|
-| [**SmartOps Demo**](smartops-demo/README.md) | Runnable Prometheus + Grafana + Alertmanager monitoring stack with Blackbox probes and a synthetic Oracle-style exporter, alert rules, provisioned dashboards, tests and CI. Synthetic data only. |
-| [**ZTFire-OSS reference engine**](ztfire-oss/README.md) | Explainable default-deny policy engine and four-mode experiment reconstruction with 22 automated tests in CI. |
+| [**SmartOps Demo**](https://github.com/nisarali2186-ux/smartops-demo) | Runnable Prometheus + Grafana + Alertmanager monitoring stack with Blackbox probes and a synthetic Oracle-style exporter, alert rules, provisioned dashboards, tests and CI. Synthetic data only. |
+| [**ZTFire-OSS reference engine**](https://github.com/nisarali2186-ux/ztfire-oss) | Explainable default-deny policy engine and four-mode experiment reconstruction with 22 automated tests in CI. |
 | [Oracle & enterprise systems](projects/oracle-enterprise-systems.md) | Oracle Database 19c, Forms/Reports 12c with WebLogic, Linux and Windows Server operations. |
 | [pfSense monitoring analysis](projects/pfsense-monitoring-analysis.md) | Interpreting long-term firewall telemetry exports and their data-quality limits. |
 | [Sindhi language chatbot](projects/sindhi-chatbot.md) | Academic NLP project (2024). |
