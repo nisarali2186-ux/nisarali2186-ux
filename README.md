@@ -4,7 +4,7 @@
 
 **Network & Infrastructure Engineer · Network Security Researcher**
 
-M.Sc. Computer Engineering (Computer Networks) · Karachi, Pakistan
+MS in Computer Engineering · Karachi, Pakistan
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2308--8041-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-2308-8041)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-engr--nisar--ali-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/engr-nisar-ali-7629a9419/)
@@ -13,29 +13,45 @@ M.Sc. Computer Engineering (Computer Networks) · Karachi, Pakistan
 
 </div>
 
-At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infrastructure. My research focuses on how networks handle failures and attacks, from cached permissions during outages to routing decisions during DDoS attacks. I use controlled experiments and simulations to study these questions.
+At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infrastructure. My research asks how networks stay dependable when something fails or someone attacks: cached permissions during outages, poisoned machine-learning updates, and routing during DDoS attacks. I test these questions with controlled experiments and simulations, and I publish the code and the results that did not work as well as those that did.
+
+**Start here**
+
+- **Newest study:** [Managing Federated Intrusion Detection Across IoT Sites](https://github.com/nisarali2186-ux/federated-iot-ids), under review at IEEE Transactions on Network and Service Management. Code, data and all 410 run results are public.
+- **Paper to read:** [Bounding Stale Access After Revocation During Authorization Service Outages](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) (author preprint, 10 pages).
+- **Something to run:** [SmartOps Demo](https://github.com/nisarali2186-ux/smartops-demo), a complete monitoring stack with synthetic data.
 
 ---
 
 ## Research
 
-| Project | Area | Status | Artefacts |
+### Papers under review
+
+| Paper | What I found | Status | Open material |
 |---|---|---|---|
-| **Bounding Stale Access After Revocation During Authorization Service Outages** | Authorization caching, network security | Author preprint · submitted to the Journal of Network and Systems Management | [PDF](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) · [Project](https://github.com/nisarali2186-ux/revocation-bounds) |
-| **Lightweight Federated Intrusion Detection for IoT Edge Networks** | Federated learning, IoT security | Preprint submitted · 276 runs archived in a results table | [Software DOI 10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) · [Project](https://github.com/nisarali2186-ux/federated-iot-ids) |
-| **ZTFire-OSS** — open-source zero-trust microsegmentation | Zero trust, network security | M.Sc. thesis completed (2026) · manuscript submitted | [Code](https://github.com/nisarali2186-ux/ztfire-oss) · [Project](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/ztfire-oss.md) |
-| **EAGLE-SDN** — entropy-guided multipath control for DDoS-resilient SDN | SDN, DDoS mitigation | Manuscript submitted · [10,200 simulation runs](https://github.com/nisarali2186-ux/eagle-sdn-v2/blob/main/VERIFICATION.md) | [Code](https://github.com/nisarali2186-ux/eagle-sdn-v2) · [Software DOI 10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) · [Project](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/eagle-sdn.md) |
-| **ORBIT-X** — explainable contextual-bandit routing for LEO satellites | Non-terrestrial networks | Manuscript submitted (2026) | [Project](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/orbit-x.md) |
-| **TRACE-IDS** — flow-based intrusion detection | Network security | Study completed · summary available | [Project](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/trace-ids.md) |
+| **Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors** | With 20% malicious sites, macro-F1 fell by at most 1.0 point, while standard averaging (FedAvg) collapsed. Without attackers, a simpler method did about as well. | Submitted to IEEE Transactions on Network and Service Management, Dec 2026 | [Code, data and 410 runs](https://github.com/nisarali2186-ux/federated-iot-ids) |
+| **Bounding Stale Access After Revocation During Authorization Service Outages** | Two gateways with the same outage and denial rates can still allow different amounts of access after a permission is revoked. | Submitted to the Journal of Network and Systems Management, Dec 2026 | [Preprint PDF](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) · [Project](https://github.com/nisarali2186-ux/revocation-bounds) |
+| **EAGLE-SDN**: entropy-guided multipath control for DDoS-resilient SDN | Studied in 10,200 fluid-model simulation runs, not on live switches. | Submitted to a journal, Dec 2026 | [Code](https://github.com/nisarali2186-ux/eagle-sdn-v2) · [Re-run report](https://github.com/nisarali2186-ux/eagle-sdn-v2/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.25393979) |
+| **ZTFire-OSS**: open-source zero-trust microsegmentation | On 480,000 synthetic requests, zero trust allowed 7.48% of unauthorised requests, and 4.54% with signature checks. These figures come from the public reconstruction. | MS thesis completed 2026 · submitted to a journal, Dec 2026 | [Code](https://github.com/nisarali2186-ux/ztfire-oss) · [Benchmark](https://github.com/nisarali2186-ux/ztfire-oss/tree/main/evidence) |
+| **SAT-HOPE**: explainable contextual-bandit handover for LEO satellite networks | Results are not public yet. | Submitted to IEEE ICC 2027, Aug 2026 | [Summary](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/sat-hope.md) |
+| **ORBIT-X**: explainable contextual-bandit routing for LEO satellite networks | Results are not public yet. | Submitted to a journal, Aug 2026 | [Summary](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/orbit-x.md) |
 
-The Zenodo DOIs identify software and results. Manuscript statuses reflect submissions as of December 2026.
+*Submitted* means sent to the journal or conference. None of these submissions has been accepted yet.
 
-### Publications and research outputs
+<p align="center"><a href="https://github.com/nisarali2186-ux/federated-iot-ids"><img src="https://raw.githubusercontent.com/nisarali2186-ux/federated-iot-ids/main/experiment/results/robustness_two_datasets.png" width="90%" alt="Macro-F1 of five federated intrusion detection methods on two datasets, with no attack, label flipping and model poisoning. The proposed method keeps its score under attack."></a></p>
+<p align="center"><em>Federated intrusion detection under attack: the new method keeps its score on both datasets, while averaging methods collapse. Bars are 95% confidence intervals over 10 seeds.</em></p>
 
-- Ali, N. (2026). *Bounding Stale Access After Revocation During Authorization Service Outages* [Author preprint]. [Read the PDF](https://github.com/nisarali2186-ux/revocation-bounds/blob/main/Revocation-Bounds.pdf).
+### Other studies
 
-- Ali, N. (2026). *Code and results for: Unified Evaluation of Non-IID Skew, Poisoning, and Communication Cost in Lightweight Federated Intrusion Detection for IoT Edge Networks* (v1) [Software]. Zenodo. [doi:10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474) (all versions: [10.5281/zenodo.25369473](https://doi.org/10.5281/zenodo.25369473)).
-- Ali, N. (2026). *EAGLE-SDN v2: code and results for a transparent entropy-guided multipath control loop for DDoS-resilient software-defined networks* (v2.0.0) [Software]. Zenodo. [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979) (all versions: [10.5281/zenodo.25393978](https://doi.org/10.5281/zenodo.25393978)).
+- [**TRACE-IDS**](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/trace-ids.md): flow-based intrusion detection. Study completed, summary only.
+- [**pfSense monitoring analysis**](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/pfsense-monitoring-analysis.md): what long-term firewall exports can and cannot tell you.
+
+### Citable outputs
+
+- Ali, N. (2026). *Bounding Stale Access After Revocation During Authorization Service Outages* [Author preprint]. [PDF](https://github.com/nisarali2186-ux/revocation-bounds/blob/main/Revocation-Bounds.pdf).
+- Ali, N. (2026). *Code and results for: Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors* [Software]. [GitHub](https://github.com/nisarali2186-ux/federated-iot-ids).
+- Ali, N. (2026). *EAGLE-SDN v2: code and results for a transparent entropy-guided multipath control loop for DDoS-resilient software-defined networks* (v2.0.0) [Software]. Zenodo. [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979).
+- Ali, N. (2026). *Code and results for: Unified Evaluation of Non-IID Skew, Poisoning, and Communication Cost in Lightweight Federated Intrusion Detection for IoT Edge Networks* (v1) [Software]. Zenodo. [doi:10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474). First version of the federated study.
 
 **Research interests:** zero-trust architecture · software-defined networking ·
 IoT and edge security · intrusion detection · network telemetry and resilience ·
@@ -48,7 +64,6 @@ non-terrestrial networks · reproducible systems evaluation.
 | [**SmartOps Demo**](https://github.com/nisarali2186-ux/smartops-demo) | Monitor synthetic database metrics and endpoint availability with Prometheus, Grafana, Alertmanager and Blackbox Exporter. Includes tests and a preconfigured dashboard. |
 | [**ZTFire-OSS reference engine**](https://github.com/nisarali2186-ux/ztfire-oss) | [Compare four policies on 480,000 synthetic requests](https://github.com/nisarali2186-ux/ztfire-oss/tree/main/evidence) across 20 seeds. Includes raw counts, timings, reproduction commands and 22 automated tests in the project. |
 | [Oracle & enterprise systems](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/oracle-enterprise-systems.md) | Oracle Database 19c, Forms/Reports 12c with WebLogic, Linux and Windows Server operations. |
-| [pfSense monitoring analysis](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/pfsense-monitoring-analysis.md) | Interpreting long-term firewall telemetry exports and their data-quality limits. |
 | [Sindhi language chatbot](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/sindhi-chatbot.md) | Academic NLP project (2024). |
 
 <p align="center"><img src="https://raw.githubusercontent.com/nisarali2186-ux/smartops-demo/main/docs/screenshots/grafana-overview.png" width="85%" alt="SmartOps demo dashboard with synthetic data"></p>
@@ -69,10 +84,10 @@ non-terrestrial networks · reproducible systems evaluation.
 
 | Degree | Institution | Completed |
 |---|---|---|
-| M.Sc. Computer Engineering (Computer Networks) | Sir Syed University of Engineering & Technology (SSUET), Karachi | Sep 2026 |
+| MS Computer Engineering | Sir Syed University of Engineering & Technology (SSUET), Karachi | Sep 2026 |
 | B.E. Telecommunication Engineering | Dawood University of Engineering & Technology (DUET), Karachi | Sep 2024 |
 
-M.Sc. thesis: *ZTFire-OSS: A Reproducible Open-Source Zero-Trust Microsegmentation Framework with Contextual Policy Evaluation.*
+MS thesis: *ZTFire-OSS: Prototype Implementation and Performance Assessment of a Zero-Trust Microsegmentation Architecture Using Open-Source Firewall Technologies.*
 
 ## Skills
 

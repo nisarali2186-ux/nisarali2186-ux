@@ -1,8 +1,8 @@
 # ZTFire-OSS — Zero-Trust Microsegmentation
 
 **Category:** Network security research and prototype  
-**Context:** M.Sc. thesis, Computer Engineering (Computer Networks)  
-**Status:** M.Sc. thesis completed (2026); journal manuscript submitted December 2026. Original source archive not yet recovered; an independent reference implementation is published in [the ZTFire-OSS repository](https://github.com/nisarali2186-ux/ztfire-oss).
+**Context:** MS thesis in Computer Engineering, *ZTFire-OSS: Prototype Implementation and Performance Assessment of a Zero-Trust Microsegmentation Architecture Using Open-Source Firewall Technologies*  
+**Status:** MS thesis completed (2026); journal manuscript submitted December 2026. Original source archive not yet recovered; an independent reference implementation is published in [the ZTFire-OSS repository](https://github.com/nisarali2186-ux/ztfire-oss).
 
 ## Overview
 

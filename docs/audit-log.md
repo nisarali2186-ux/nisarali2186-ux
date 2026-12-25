@@ -44,3 +44,7 @@ Added the authorization revocation preprint to the website and release table. Li
 ### Original profile layout restored — 20 December 2026
 
 Restored the introduction, research interests, publication entries, dashboard and section layout from the profile before the portfolio redesign. Retained the revocation preprint and linked the dedicated EAGLE-SDN repository. The original research files remain available in this repository.
+
+### Research status update — 25 December 2026
+
+Replaced the federated study's outdated status: its first preprint was not posted by Preprints.org, and a new study (410 runs) was submitted to IEEE Transactions on Network and Service Management. Added SAT-HOPE (submitted to IEEE ICC 2027), which was missing. Corrected the thesis title to the one on the official university record. Every submission status was checked against the journal's or conference's own acknowledgement email.

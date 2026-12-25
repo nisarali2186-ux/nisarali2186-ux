@@ -2,16 +2,17 @@
 
 A project page on GitHub is not a journal publication. This table states what
 is public for each project and what still has to happen before a release.
-Last reviewed 20 December 2026. The detailed history of audits is in
+Last reviewed 25 December 2026. The detailed history of audits is in
 [docs/audit-log.md](../docs/audit-log.md).
 
 | Project | Publication status | What is public | Next gate |
 |---|---|---|---|
 | [Authorization revocation](revocation-bounds.md) | Author preprint · submitted to the Journal of Network and Systems Management (Dec 2026) | [Paper](../papers/Revocation-Bounds.pdf) and study summary. The journal supplement is excluded from the public repository. | Editorial assessment and independent field validation |
-| Federated IoT IDS | Preprint submitted (Dec 2026) | Code and archived results on [Zenodo](https://doi.org/10.5281/zenodo.25369474) | Fresh full rerun on CIC-IoT2023; preprint screening |
+| [Federated IoT IDS](federated-iot-ids.md) | Submitted to IEEE Transactions on Network and Service Management (25 Dec 2026) | Code, prepared data and all 410 run results on [GitHub](https://github.com/nisarali2186-ux/federated-iot-ids); first version on [Zenodo](https://doi.org/10.5281/zenodo.25369474); manuscript withheld during review | Editorial decision |
 | ZTFire-OSS | Thesis completed; journal manuscript submitted (Dec 2026) | Independent reference engine and reconstruction, 22 tests in CI; ground truth independent of the policy | Recover original source and raw data |
 | EAGLE-SDN | Manuscript submitted (Dec 2026) | Code and per-seed results (10,200 runs, fully re-run) on [Zenodo](https://doi.org/10.5281/zenodo.25393979); manuscript withheld during review; InSDN data not redistributed | Editorial decision |
 | ORBIT-X | Manuscript submitted (Aug 2026) | Description only | Recover simulator, seeds and raw results |
+| [SAT-HOPE](sat-hope.md) | Submitted to IEEE ICC 2027 (Aug 2026) | Description only | Conference decision |
 | TRACE-IDS | Study completed | Description only | Recover implementation, dataset provenance and evaluation outputs |
 | Sindhi chatbot | Academic project (2024) | Description only | Recover source, data and evaluation |
 | SmartOps | Professional architecture | Runnable [demo with synthetic data](../smartops-demo/README.md), tests and CI | none for the demo; production configuration stays private |
