@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Code and results for: How long should a benign recording be? False-alarm budgets in network intrusion detection under bursty traffic"
+type: software
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/nisarali2186-ux/nisarali2186-ux/tree/main/research/benign-recording"
+authors:
+  - family-names: Ali
+    given-names: Nisar
+    affiliation: "Sir Syed University of Engineering and Technology, Karachi, Pakistan"
+    orcid: "https://orcid.org/0009-0003-2308-8041"
+keywords:
+  - intrusion detection
+  - false alarms
+  - threshold calibration
+  - temporal dependence
+  - network monitoring

@@ -48,3 +48,7 @@ Restored the introduction, research interests, publication entries, dashboard an
 ### Research status update — 25 December 2026
 
 Replaced the federated study's outdated status: its first preprint was not posted by Preprints.org, and a new study (410 runs) was submitted to IEEE Transactions on Network and Service Management. Added SAT-HOPE (submitted to IEEE ICC 2027), which was missing. Corrected the thesis title to the one on the official university record. Every submission status was checked against the journal's or conference's own acknowledgement email.
+
+### Benign recording study added — 25 December 2026
+
+Added the study on benign recording length and false-alarm budgets, submitted to Computer Networks (Elsevier) on 25 December 2026; the status was checked against the journal's acknowledgement email. Published the code, the protocol and the summary tables under `research/benign-recording/`. The manuscript is withheld during review.

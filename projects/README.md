@@ -12,6 +12,7 @@ This directory documents selected engineering and research projects. Each page s
 
 - [Authorization revocation](https://github.com/nisarali2186-ux/revocation-bounds) — [read the preprint](../papers/Revocation-Bounds.pdf) on cached access during outages and established TCP sessions.
 - [Federated IoT Intrusion Detection](https://github.com/nisarali2186-ux/federated-iot-ids) — keeping a federated detector dependable under poisoned updates, label skew and label errors. Code, data and 410 runs.
+- [Benign recording length](benign-recording.md) — how long to record normal traffic so that an intrusion detector keeps to its false-alarm budget. [Code and results](../research/benign-recording).
 - [ZTFire-OSS](ztfire-oss.md) — zero-trust microsegmentation thesis and prototype. [Reference implementation](https://github.com/nisarali2186-ux/ztfire-oss).
 - [EAGLE-SDN](eagle-sdn.md) — [simulation code and results](https://github.com/nisarali2186-ux/eagle-sdn-v2) · entropy-guided multipath control for DDoS-resilient SDN. [Zenodo DOI](https://doi.org/10.5281/zenodo.25393979) (software and results).
 - [ORBIT-X](orbit-x.md) — explainable contextual-bandit routing for LEO satellite networks.

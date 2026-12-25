@@ -13,11 +13,12 @@ MS in Computer Engineering · Karachi, Pakistan
 
 </div>
 
-At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infrastructure. My research asks how networks stay dependable when something fails or someone attacks: cached permissions during outages, poisoned machine-learning updates, and routing during DDoS attacks. I test these questions with controlled experiments and simulations, and I publish the code and the results that did not work as well as those that did.
+At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infrastructure. My research asks how networks stay dependable when something fails or someone attacks: cached permissions during outages, poisoned machine-learning updates, false alarms in intrusion detection, and routing during DDoS attacks. I test these questions with controlled experiments and simulations, and I publish the code and the results that did not work as well as those that did.
 
 **Start here**
 
-- **Newest study:** [Managing Federated Intrusion Detection Across IoT Sites](https://github.com/nisarali2186-ux/federated-iot-ids), under review at IEEE Transactions on Network and Service Management. Code, data and all 410 run results are public.
+- **Newest study:** [How long should a benign recording be?](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/benign-recording.md), under review at Computer Networks (Elsevier). It tests how well alert thresholds keep to a false-alarm budget. Code and result tables are public.
+- **Also new:** [Managing Federated Intrusion Detection Across IoT Sites](https://github.com/nisarali2186-ux/federated-iot-ids), under review at IEEE Transactions on Network and Service Management. Code, data and all 410 run results are public.
 - **Paper to read:** [Bounding Stale Access After Revocation During Authorization Service Outages](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) (author preprint, 10 pages).
 - **Something to run:** [SmartOps Demo](https://github.com/nisarali2186-ux/smartops-demo), a complete monitoring stack with synthetic data.
 
@@ -29,6 +30,7 @@ At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infra
 
 | Paper | What I found | Status | Open material |
 |---|---|---|---|
+| **How long should a benign recording be?** False-alarm budgets in network intrusion detection under bursty traffic | At 229 institutions over 40 weeks, a certified alert threshold broke its 5% false-alarm budget in 32% of deployments (goal: 10%). Aiming at half the budget cut this to 3–9%, at some cost in detection. | Submitted to Computer Networks (Elsevier), Dec 2026 | [Code and results](https://github.com/nisarali2186-ux/nisarali2186-ux/tree/main/research/benign-recording) · [Project](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/benign-recording.md) |
 | **Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors** | With 20% malicious sites, macro-F1 fell by at most 1.0 point, while standard averaging (FedAvg) collapsed. Without attackers, a simpler method did about as well. | Submitted to IEEE Transactions on Network and Service Management, Dec 2026 | [Code, data and 410 runs](https://github.com/nisarali2186-ux/federated-iot-ids) |
 | **Bounding Stale Access After Revocation During Authorization Service Outages** | Two gateways with the same outage and denial rates can still allow different amounts of access after a permission is revoked. | Submitted to the Journal of Network and Systems Management, Dec 2026 | [Preprint PDF](https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/papers/Revocation-Bounds.pdf) · [Project](https://github.com/nisarali2186-ux/revocation-bounds) |
 | **EAGLE-SDN**: entropy-guided multipath control for DDoS-resilient SDN | Studied in 10,200 fluid-model simulation runs, not on live switches. | Submitted to a journal, Dec 2026 | [Code](https://github.com/nisarali2186-ux/eagle-sdn-v2) · [Re-run report](https://github.com/nisarali2186-ux/eagle-sdn-v2/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.25393979) |
@@ -49,6 +51,7 @@ At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infra
 ### Citable outputs
 
 - Ali, N. (2026). *Bounding Stale Access After Revocation During Authorization Service Outages* [Author preprint]. [PDF](https://github.com/nisarali2186-ux/revocation-bounds/blob/main/Revocation-Bounds.pdf).
+- Ali, N. (2026). *Code and results for: How long should a benign recording be? False-alarm budgets in network intrusion detection under bursty traffic* [Software]. [GitHub](https://github.com/nisarali2186-ux/nisarali2186-ux/tree/main/research/benign-recording).
 - Ali, N. (2026). *Code and results for: Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors* [Software]. [GitHub](https://github.com/nisarali2186-ux/federated-iot-ids).
 - Ali, N. (2026). *EAGLE-SDN v2: code and results for a transparent entropy-guided multipath control loop for DDoS-resilient software-defined networks* (v2.0.0) [Software]. Zenodo. [doi:10.5281/zenodo.25393979](https://doi.org/10.5281/zenodo.25393979).
 - Ali, N. (2026). *Code and results for: Unified Evaluation of Non-IID Skew, Poisoning, and Communication Cost in Lightweight Federated Intrusion Detection for IoT Edge Networks* (v1) [Software]. Zenodo. [doi:10.5281/zenodo.25369474](https://doi.org/10.5281/zenodo.25369474). First version of the federated study.

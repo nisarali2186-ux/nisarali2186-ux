@@ -37,9 +37,14 @@ main{overflow-wrap:anywhere}a:focus-visible{outline:2px solid var(--accent);outl
 </p>
 </header>
 
-<p>At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infrastructure. My research asks how networks stay dependable when something fails or someone attacks: cached permissions during outages, poisoned machine-learning updates, and routing during DDoS attacks. I test these questions with controlled experiments and simulations, and I publish the results that did not work as well as those that did.</p>
+<p>At Microlinks, I manage enterprise networks, firewalls, servers and Oracle infrastructure. My research asks how networks stay dependable when something fails or someone attacks: cached permissions during outages, poisoned machine-learning updates, false alarms in intrusion detection, and routing during DDoS attacks. I test these questions with controlled experiments and simulations, and I publish the results that did not work as well as those that did.</p>
 
 <h2>Research</h2>
+<div class="card"><span class="status">Submitted to Computer Networks (Elsevier)</span>
+<h3>How long should a benign recording be? False-alarm budgets in network intrusion detection under bursty traffic</h3>
+<p>Operators often set an alert threshold from a recording of normal traffic. At 229 institutions over 40 weeks, such a certified threshold exceeded its 5% false-alarm budget in 32% of deployments, against a goal of 10%. With the same scores shuffled in time, a rule that assumes independence met the goal, so traffic bursts are the cause. Aiming at half the budget cut the failures to 3–9%, at some cost in detection. One of three criteria fixed in advance was not met.</p>
+<p><img src="assets/benign-recording.png" alt="Share of deployments over the false-alarm budget against recording length, for four threshold rules, in real time order and with the same scores shuffled" loading="lazy" style="background:#fff"></p>
+<p><a href="https://github.com/nisarali2186-ux/nisarali2186-ux/tree/main/research/benign-recording">Code and results</a> · <a href="https://github.com/nisarali2186-ux/nisarali2186-ux/blob/main/projects/benign-recording.md">Project page</a></p></div>
 <div class="card"><span class="status">Submitted to IEEE Transactions on Network and Service Management</span>
 <h3>Managing Federated Intrusion Detection Across IoT Sites Under Poisoned Updates, Label Skew, and Label Errors</h3>
 <p>With 20% malicious sites, the proposed scheme lost at most 1.0 point of macro-F1 on two datasets, while standard federated averaging collapsed. Without attackers, a simpler method did about as well. The study covers 410 simulated runs with 10 seeds.</p>
