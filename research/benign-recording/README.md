@@ -2,7 +2,7 @@
 
 **Author:** Nisar Ali, Sir Syed University of Engineering and Technology, Karachi, Pakistan ([ORCID](https://orcid.org/0009-0003-2308-8041))
 
-**Status:** the paper *"How long should a benign recording be? False-alarm budgets in network intrusion detection under bursty traffic"* was submitted to Computer Networks (Elsevier) on 25 December 2026 and is under review. It has not been accepted or published. The manuscript is not posted here. For the main results, see the [project page](../../projects/benign-recording.md).
+**Status:** this folder holds the first study. An extended version of the paper, *"Keeping a false-alarm budget in network intrusion detection: recording length, stricter targets, and online thresholds under bursty traffic"*, was submitted to the International Journal of Network Management (Wiley) on 30 December 2026 and is under review. It has not been accepted or published. The manuscript is not posted here. For the main results, see the [project page](../../projects/benign-recording.md).
 
 | File | Content |
 |---|---|

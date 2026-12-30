@@ -4,7 +4,7 @@
 
 **Category:** Intrusion detection, network monitoring
 
-**Status:** submitted to Computer Networks (Elsevier) on 25 December 2026; under review. Not accepted or published. The manuscript is not posted here.
+**Status:** an extended version, *"Keeping a false-alarm budget in network intrusion detection: recording length, stricter targets, and online thresholds under bursty traffic"*, was submitted to the International Journal of Network Management (Wiley) on 30 December 2026; under review. This page covers the first study. Not accepted or published. The manuscript is not posted here.
 
 **[Open the code, protocol and result tables](../research/benign-recording)**
 

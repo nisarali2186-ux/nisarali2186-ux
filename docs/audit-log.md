@@ -52,3 +52,7 @@ Replaced the federated study's outdated status: its first preprint was not poste
 ### Benign recording study added — 25 December 2026
 
 Added the study on benign recording length and false-alarm budgets, submitted to Computer Networks (Elsevier) on 25 December 2026; the status was checked against the journal's acknowledgement email. Published the code, the protocol and the summary tables under `research/benign-recording/`. The manuscript is withheld during review.
+
+### Submission statuses updated — 30 December 2026
+
+The federated study is no longer under review at IEEE Transactions on Network and Service Management; it was submitted to Computer Communications (Elsevier) on 30 December 2026. The benign recording study is no longer under review at Computer Networks; an extended version was submitted to the International Journal of Network Management (Wiley) on 30 December 2026. Both were checked against the journals' submission confirmations.
