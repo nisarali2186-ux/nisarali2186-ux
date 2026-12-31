@@ -1,8 +1,8 @@
-# Managing Federated Intrusion Detection Across IoT Sites
+# Federated intrusion detection for the Internet of Things under poisoning attacks, label skew, and label errors
 
 **Category:** Federated learning, IoT security, security management
 
-**Status:** manuscript completed; journal submission in progress. Not accepted or published.
+**Status:** submitted to Security and Privacy (Wiley) on 31 December 2026; under review. Not accepted or published.
 
 **[Open the repository: code, data and all 410 run results](https://github.com/nisarali2186-ux/federated-iot-ids)**
 

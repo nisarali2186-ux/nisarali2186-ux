@@ -59,4 +59,4 @@ The federated study is no longer under review at IEEE Transactions on Network an
 
 ### Federated study status — 31 December 2026
 
-The federated study is no longer under review at Computer Communications. Its journal submission is in progress.
+The federated study is no longer under review at Computer Communications. It was submitted to Security and Privacy (Wiley) on 31 December 2026, under the title "Federated intrusion detection for the Internet of Things under poisoning attacks, label skew, and label errors".
