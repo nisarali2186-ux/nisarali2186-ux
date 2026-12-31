@@ -2,7 +2,7 @@
 
 **Category:** Federated learning, IoT security, security management
 
-**Status:** submitted to Computer Communications (Elsevier) on 30 December 2026; under review. Not accepted or published.
+**Status:** manuscript completed; journal submission in progress. Not accepted or published.
 
 **[Open the repository: code, data and all 410 run results](https://github.com/nisarali2186-ux/federated-iot-ids)**
 
